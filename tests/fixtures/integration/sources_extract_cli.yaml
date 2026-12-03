@@ -1,0 +1,14 @@
+sources:
+  - id: uy-prometeo-pypi
+    country: UY
+    kind: evidence
+    priority: 1
+    follow_links: false
+    url: https://pypi.org/project/prometeo/
+    notes: fixture cli extract_api_spec
+  - id: missing-fixture
+    country: MX
+    kind: evidence
+    priority: 1
+    url: https://example.com/missing
+    notes: sin txt en fixtures

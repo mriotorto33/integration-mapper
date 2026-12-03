@@ -1,0 +1,58 @@
+[
+  {
+    "contraparte": "BBVA MEXICO",
+    "estado": "active",
+    "evidencia_url": "https://www.bbva.mx/empresas/banca-electronica-y-canales/host-to-host.html",
+    "fecha_verificacion": "2026-11-18T18:32:51.225056+00:00",
+    "proposito": null,
+    "tipo": "sftp"
+  },
+  {
+    "contraparte": "FINTOC, S.A. de C.V.",
+    "estado": "active",
+    "evidencia_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md",
+    "fecha_verificacion": "2026-11-19T17:41:44.371487+00:00",
+    "proposito": "extractos",
+    "tipo": "api"
+  },
+  {
+    "contraparte": "Banco Itaú Uruguay S.A.",
+    "estado": "active",
+    "evidencia_url": "https://www.itaulinkempresa.com.uy/ilestatic/manual/Formato_Upload_IEmpresa.pdf",
+    "fecha_verificacion": "2026-11-19T19:35:20.005151+00:00",
+    "proposito": "pagos",
+    "tipo": "sftp"
+  },
+  {
+    "contraparte": "Citibank N.A. (Sucursal Uruguay)",
+    "estado": "active",
+    "evidencia_url": "https://www.citibank.com/icg/sa/latam/uruguay/cash-management/assets/docs/pagos.pdf",
+    "fecha_verificacion": "2026-11-18T18:33:00.522528+00:00",
+    "proposito": null,
+    "tipo": "sftp"
+  },
+  {
+    "contraparte": "Aspel SAE",
+    "estado": "active",
+    "evidencia_url": "https://assets-latam-mx-wp-pd-cmhfg3g8dja4gaad.a03.azurefd.net/wordpress/2025/04/ficha-tecnica-prod.pdf",
+    "fecha_verificacion": "2026-11-19T14:39:33.146140+00:00",
+    "proposito": "desconocido",
+    "tipo": "db"
+  },
+  {
+    "contraparte": "Alegra",
+    "estado": "active",
+    "evidencia_url": "https://developer.alegra.com/reference/autenticaci%C3%B3n",
+    "fecha_verificacion": "2026-11-19T14:40:02.154987+00:00",
+    "proposito": "desconocido",
+    "tipo": "api"
+  },
+  {
+    "contraparte": "Banco Central del Uruguay (BCU)",
+    "estado": "active",
+    "evidencia_url": "https://www.gub.uy/tramites/solicitud-informacion-contable-instituciones",
+    "fecha_verificacion": "2026-11-19T14:51:11.233410+00:00",
+    "proposito": "desconocido",
+    "tipo": "email"
+  }
+]

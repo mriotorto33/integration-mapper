@@ -1,0 +1,4384 @@
+[
+  {
+    "after": {
+      "name": "ACTINVER",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:55.067153+00:00",
+    "id": 1,
+    "run_id": 1,
+    "subject_id": 1,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "AFIRME",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:55.145208+00:00",
+    "id": 2,
+    "run_id": 1,
+    "subject_id": 2,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "AZTECA",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:55.216672+00:00",
+    "id": 3,
+    "run_id": 1,
+    "subject_id": 3,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BAJIO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:55.286203+00:00",
+    "id": 4,
+    "run_id": 1,
+    "subject_id": 4,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANAMEX",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:55.368999+00:00",
+    "id": 5,
+    "run_id": 1,
+    "subject_id": 5,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANCO COVALTO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:55.460244+00:00",
+    "id": 6,
+    "run_id": 1,
+    "subject_id": 6,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANCO S3",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:55.576959+00:00",
+    "id": 7,
+    "run_id": 1,
+    "subject_id": 7,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANCOPPEL",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:55.667028+00:00",
+    "id": 8,
+    "run_id": 1,
+    "subject_id": 8,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANCREA",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:55.759583+00:00",
+    "id": 9,
+    "run_id": 1,
+    "subject_id": 9,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANK OF AMERICA",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:55.858214+00:00",
+    "id": 10,
+    "run_id": 1,
+    "subject_id": 10,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANK OF CHINA",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:55.984811+00:00",
+    "id": 11,
+    "run_id": 1,
+    "subject_id": 11,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANKAOOL",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:56.110787+00:00",
+    "id": 12,
+    "run_id": 1,
+    "subject_id": 12,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANORTE",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:56.211439+00:00",
+    "id": 13,
+    "run_id": 1,
+    "subject_id": 13,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANREGIO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:56.295105+00:00",
+    "id": 14,
+    "run_id": 1,
+    "subject_id": 14,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANSI",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:56.378814+00:00",
+    "id": 15,
+    "run_id": 1,
+    "subject_id": 15,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BARCLAYS",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:56.488494+00:00",
+    "id": 16,
+    "run_id": 1,
+    "subject_id": 16,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BBASE",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:56.563758+00:00",
+    "id": 17,
+    "run_id": 1,
+    "subject_id": 17,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BBVA MEXICO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:56.648795+00:00",
+    "id": 18,
+    "run_id": 1,
+    "subject_id": 18,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BMONEX",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:56.745841+00:00",
+    "id": 19,
+    "run_id": 1,
+    "subject_id": 19,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CITI MEXICO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:56.824135+00:00",
+    "id": 20,
+    "run_id": 1,
+    "subject_id": 20,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "COMPARTAMOS",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:56.895719+00:00",
+    "id": 21,
+    "run_id": 1,
+    "subject_id": 21,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CONSUBANCO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:56.976457+00:00",
+    "id": 22,
+    "run_id": 1,
+    "subject_id": 22,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "DONDE",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:57.052325+00:00",
+    "id": 23,
+    "run_id": 1,
+    "subject_id": 23,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "HEY BANCO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:57.129697+00:00",
+    "id": 24,
+    "run_id": 1,
+    "subject_id": 24,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "HSBC",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:57.189665+00:00",
+    "id": 25,
+    "run_id": 1,
+    "subject_id": 25,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "ICBC",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:57.268720+00:00",
+    "id": 26,
+    "run_id": 1,
+    "subject_id": 26,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "INBURSA",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:57.356405+00:00",
+    "id": 27,
+    "run_id": 1,
+    "subject_id": 27,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "INMOBILIARIO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:57.450857+00:00",
+    "id": 28,
+    "run_id": 1,
+    "subject_id": 28,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "INTERCAM BANCO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:57.558318+00:00",
+    "id": 29,
+    "run_id": 1,
+    "subject_id": 29,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "INVEX",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:57.638291+00:00",
+    "id": 30,
+    "run_id": 1,
+    "subject_id": 30,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "JP MORGAN",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:57.751181+00:00",
+    "id": 31,
+    "run_id": 1,
+    "subject_id": 31,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "KAPITAL",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:57.853777+00:00",
+    "id": 32,
+    "run_id": 1,
+    "subject_id": 32,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "MIFEL",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:57.937801+00:00",
+    "id": 33,
+    "run_id": 1,
+    "subject_id": 33,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "MIZUHO BANK",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:58.035283+00:00",
+    "id": 34,
+    "run_id": 1,
+    "subject_id": 34,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "MUFG",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:58.138287+00:00",
+    "id": 35,
+    "run_id": 1,
+    "subject_id": 35,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "MULTIVA BANCO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:58.238876+00:00",
+    "id": 36,
+    "run_id": 1,
+    "subject_id": 36,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "NUBANK",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:58.322677+00:00",
+    "id": 37,
+    "run_id": 1,
+    "subject_id": 37,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "PAGATODO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:58.418119+00:00",
+    "id": 38,
+    "run_id": 1,
+    "subject_id": 38,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "REVOLUT BANK",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:58.520524+00:00",
+    "id": 39,
+    "run_id": 1,
+    "subject_id": 39,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "SABADELL",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:58.601876+00:00",
+    "id": 40,
+    "run_id": 1,
+    "subject_id": 40,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "SANTANDER",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:59.022952+00:00",
+    "id": 41,
+    "run_id": 1,
+    "subject_id": 41,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "SCOTIABANK",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:12:59.220139+00:00",
+    "id": 42,
+    "run_id": 1,
+    "subject_id": 42,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "SHINHAN",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:00.194105+00:00",
+    "id": 43,
+    "run_id": 1,
+    "subject_id": 43,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "UALA",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:00.678721+00:00",
+    "id": 44,
+    "run_id": 1,
+    "subject_id": 44,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "VE POR MAS",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:00.771054+00:00",
+    "id": 45,
+    "run_id": 1,
+    "subject_id": 45,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "VOLKSWAGEN",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:00.831364+00:00",
+    "id": 46,
+    "run_id": 1,
+    "subject_id": 46,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BABIEN",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:00.886301+00:00",
+    "id": 47,
+    "run_id": 1,
+    "subject_id": 47,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANCOMEXT",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:00.976507+00:00",
+    "id": 48,
+    "run_id": 1,
+    "subject_id": 48,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANJERCITO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.024712+00:00",
+    "id": 49,
+    "run_id": 1,
+    "subject_id": 49,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BANOBRAS",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.089410+00:00",
+    "id": 50,
+    "run_id": 1,
+    "subject_id": 50,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "HIPOTECARIA FED",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.138848+00:00",
+    "id": 51,
+    "run_id": 1,
+    "subject_id": 51,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "NAFIN",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.194869+00:00",
+    "id": 52,
+    "run_id": 1,
+    "subject_id": 52,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "ALBO",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.255310+00:00",
+    "id": 53,
+    "run_id": 1,
+    "subject_id": 53,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "ARCUS FI",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.343617+00:00",
+    "id": 54,
+    "run_id": 1,
+    "subject_id": 54,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CASHI CUENTA",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.469381+00:00",
+    "id": 55,
+    "run_id": 1,
+    "subject_id": 55,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CLIP",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.575133+00:00",
+    "id": 56,
+    "run_id": 1,
+    "subject_id": 56,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CUENCA",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.649062+00:00",
+    "id": 57,
+    "run_id": 1,
+    "subject_id": 57,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "DEP Y PAG DIG",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.702756+00:00",
+    "id": 58,
+    "run_id": 1,
+    "subject_id": 58,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "MercadoLibre, S.A. de C.V.",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.758116+00:00",
+    "id": 59,
+    "run_id": 1,
+    "subject_id": 59,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "MexPago Transacciones, S.A.P.I. de C.V.",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.811876+00:00",
+    "id": 60,
+    "run_id": 1,
+    "subject_id": 60,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "NVIO Pagos México, S.A.P.I. de C.V.",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.856923+00:00",
+    "id": 61,
+    "run_id": 1,
+    "subject_id": 61,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Peibo Fintech, S.A.P.I. de C.V.",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.901980+00:00",
+    "id": 62,
+    "run_id": 1,
+    "subject_id": 62,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "PayPal Payments México, S.A.P.I. de C.V.",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:01.951062+00:00",
+    "id": 63,
+    "run_id": 1,
+    "subject_id": 63,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Compropago, S.A. de C.V.",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.000836+00:00",
+    "id": 64,
+    "run_id": 1,
+    "subject_id": 64,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Sistema de Transferencias y Pagos STP, S.A. de C.V.",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.053837+00:00",
+    "id": 65,
+    "run_id": 1,
+    "subject_id": 65,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Altor Casa de Bolsa, S.A. de C.V.",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.108755+00:00",
+    "id": 66,
+    "run_id": 1,
+    "subject_id": 66,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Casa de Bolsa Finamex, S.A.B. de C.V.",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.163241+00:00",
+    "id": 67,
+    "run_id": 1,
+    "subject_id": 67,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Grupo Bursátil Mexicano, S.A. de C.V., Casa de Bolsa",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.216321+00:00",
+    "id": 68,
+    "run_id": 1,
+    "subject_id": 68,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Kuspit Casa de Bolsa, S.A. de C.V.",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.263797+00:00",
+    "id": 69,
+    "run_id": 1,
+    "subject_id": 69,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Masari Casa de Bolsa, S.A.",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.313440+00:00",
+    "id": 70,
+    "run_id": 1,
+    "subject_id": 70,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Monex Casa de Bolsa, S.A. de C.V.",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.368983+00:00",
+    "id": 71,
+    "run_id": 1,
+    "subject_id": 71,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "TRF Casa de Bolsa, S.A. de C.V.",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.438548+00:00",
+    "id": 72,
+    "run_id": 1,
+    "subject_id": 72,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Valores Mexicanos Casa de Bolsa, S.A. de C.V.",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.494916+00:00",
+    "id": 73,
+    "run_id": 1,
+    "subject_id": 73,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Value, S.A. de C.V., Casa de Bolsa, Value Grupo Financiero",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.551782+00:00",
+    "id": 74,
+    "run_id": 1,
+    "subject_id": 74,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Opciones Empresariales del Noreste, S.A. de C.V., Sociedad Financiera Popular",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.610916+00:00",
+    "id": 75,
+    "run_id": 1,
+    "subject_id": 75,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Solución Asea, S.A. de C.V., Sociedad Financiera Popular",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.670797+00:00",
+    "id": 76,
+    "run_id": 1,
+    "subject_id": 76,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Crediclub, S.A. de C.V., Sociedad Financiera Popular",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.781095+00:00",
+    "id": 77,
+    "run_id": 1,
+    "subject_id": 77,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Fincomún Servicios Financieros, S.A. de C.V., Sociedad Financiera Popular",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.839488+00:00",
+    "id": 78,
+    "run_id": 1,
+    "subject_id": 78,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Fondea Technologies, S.A. de C.V., Sociedad Financiera Popular",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.896647+00:00",
+    "id": 79,
+    "run_id": 1,
+    "subject_id": 79,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "KLAR TECHNOLOGIES, S.A. DE C.V., Sociedad Financiera Popular",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:02.944718+00:00",
+    "id": 80,
+    "run_id": 1,
+    "subject_id": 80,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Libertad Servicios Financieros, S.A. de C.V., Sociedad Financiera Popular",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.002175+00:00",
+    "id": 81,
+    "run_id": 1,
+    "subject_id": 81,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Unagra, S.A. de C.V., Sociedad Financiera Popular",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.054770+00:00",
+    "id": 82,
+    "run_id": 1,
+    "subject_id": 82,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "FINCO PAY, S.A. de C.V.",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.111843+00:00",
+    "id": 83,
+    "run_id": 1,
+    "subject_id": 83,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "FINTOC, S.A. de C.V.",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.161379+00:00",
+    "id": 84,
+    "run_id": 1,
+    "subject_id": 84,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Cobre Technology, S.A. de C.V.",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.215761+00:00",
+    "id": 85,
+    "run_id": 1,
+    "subject_id": 85,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Transfer Directo México, S.A. de C.V.",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.269960+00:00",
+    "id": 86,
+    "run_id": 1,
+    "subject_id": 86,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Caja Popular Mexicana, S.C. de A.P. de R.L. de C.V.",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.370556+00:00",
+    "id": 87,
+    "run_id": 1,
+    "subject_id": 87,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Caja de Ahorro de los Telefonistas, S.C. de A.P. de R.L. de C.V.",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.433417+00:00",
+    "id": 88,
+    "run_id": 1,
+    "subject_id": 88,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Coopdesarrollo, S.C. de A.P. de R.L. de C.V.",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.491531+00:00",
+    "id": 89,
+    "run_id": 1,
+    "subject_id": 89,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Caja Popular Cristóbal Colón, S.C. de R.L. de C.V.",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.544147+00:00",
+    "id": 90,
+    "run_id": 1,
+    "subject_id": 90,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Operadora de Pagos Móviles México, S.A. de C.V.",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.593009+00:00",
+    "id": 91,
+    "run_id": 1,
+    "subject_id": 91,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Profuturo Afore, S.A. de C.V.",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.647920+00:00",
+    "id": 92,
+    "run_id": 1,
+    "subject_id": 92,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.708356+00:00",
+    "id": 93,
+    "run_id": 1,
+    "subject_id": 93,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Indeval, S.A. de C.V. Institución para el Depósito de Valores",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:03.766143+00:00",
+    "id": 94,
+    "run_id": 1,
+    "subject_id": 94,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco Bilbao Vizcaya Argentaria",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:21.620074+00:00",
+    "id": 95,
+    "run_id": 2,
+    "subject_id": 95,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco de la Nación Argentina",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:21.727128+00:00",
+    "id": 96,
+    "run_id": 2,
+    "subject_id": 96,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco Hipotecario del Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:21.830508+00:00",
+    "id": 97,
+    "run_id": 2,
+    "subject_id": 97,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco ITAU",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:21.930563+00:00",
+    "id": 98,
+    "run_id": 2,
+    "subject_id": 98,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco Santander",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:22.030792+00:00",
+    "id": 99,
+    "run_id": 2,
+    "subject_id": 99,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banque Heritage",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:22.562663+00:00",
+    "id": 100,
+    "run_id": 2,
+    "subject_id": 100,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Bapro",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:22.773164+00:00",
+    "id": 101,
+    "run_id": 2,
+    "subject_id": 101,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BROU - Banco de la República Oriental del Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:22.988914+00:00",
+    "id": 102,
+    "run_id": 2,
+    "subject_id": 102,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Citibank N.A. Sucursal",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:23.126777+00:00",
+    "id": 103,
+    "run_id": 2,
+    "subject_id": 103,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "HSBC Bank",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:23.246250+00:00",
+    "id": 104,
+    "run_id": 2,
+    "subject_id": 104,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Mi Dinero",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:23.360665+00:00",
+    "id": 105,
+    "run_id": 2,
+    "subject_id": 105,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Oca Blue",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:23.441803+00:00",
+    "id": 106,
+    "run_id": 2,
+    "subject_id": 106,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Prex",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:23.520126+00:00",
+    "id": 107,
+    "run_id": 2,
+    "subject_id": 107,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Redpagos",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:23.609665+00:00",
+    "id": 108,
+    "run_id": 2,
+    "subject_id": 108,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Scotiabank",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:23.712356+00:00",
+    "id": 109,
+    "run_id": 2,
+    "subject_id": 109,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BROU",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "BROU - Banco de la República Oriental del Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:13:23.791279+00:00",
+    "id": 110,
+    "run_id": 2,
+    "subject_id": 102,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BHU",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Hipotecario del Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:13:23.878729+00:00",
+    "id": 111,
+    "run_id": 2,
+    "subject_id": 97,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Itau",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco ITAU",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:13:23.959973+00:00",
+    "id": 112,
+    "run_id": 2,
+    "subject_id": 98,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Santander",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Santander",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:13:24.037773+00:00",
+    "id": 113,
+    "run_id": 2,
+    "subject_id": 99,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Heritage",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banque Heritage",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:13:24.144353+00:00",
+    "id": 114,
+    "run_id": 2,
+    "subject_id": 100,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Citibank",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Citibank N.A. Sucursal",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:13:24.232023+00:00",
+    "id": 115,
+    "run_id": 2,
+    "subject_id": 103,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "HSBC",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:13:24.312713+00:00",
+    "id": 116,
+    "run_id": 2,
+    "subject_id": 110,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Nacion",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco de la Nación Argentina",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:13:24.395334+00:00",
+    "id": 117,
+    "run_id": 2,
+    "subject_id": 96,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BBVA",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Bilbao Vizcaya Argentaria",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:13:24.489228+00:00",
+    "id": 118,
+    "run_id": 2,
+    "subject_id": 95,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco de la República Oriental del Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "BROU",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:14:14.865879+00:00",
+    "id": 119,
+    "run_id": 3,
+    "subject_id": 102,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco Hipotecario del Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "BHU",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:14:14.904083+00:00",
+    "id": 120,
+    "run_id": 3,
+    "subject_id": 97,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco BANDES Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:14:14.976804+00:00",
+    "id": 121,
+    "run_id": 3,
+    "subject_id": 111,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco Bilbao Vizcaya Argentaria Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "BBVA",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:14:15.024744+00:00",
+    "id": 122,
+    "run_id": 3,
+    "subject_id": 95,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco BTG Pactual Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:14:15.127667+00:00",
+    "id": 123,
+    "run_id": 3,
+    "subject_id": 112,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco de la Nación Argentina (Sucursal Uruguay)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Nacion",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:14:15.205870+00:00",
+    "id": 124,
+    "run_id": 3,
+    "subject_id": 96,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco Itaú Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Itau",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:14:15.262236+00:00",
+    "id": 125,
+    "run_id": 3,
+    "subject_id": 98,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco Santander S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Santander",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:14:15.365221+00:00",
+    "id": 126,
+    "run_id": 3,
+    "subject_id": 99,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banque Heritage (Uruguay) S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Heritage",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:14:15.454987+00:00",
+    "id": 127,
+    "run_id": 3,
+    "subject_id": 100,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Citibank N.A. (Sucursal Uruguay)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Citibank",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:14:15.564559+00:00",
+    "id": 128,
+    "run_id": 3,
+    "subject_id": 103,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Scotiabank Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Scotiabank",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:14:15.615509+00:00",
+    "id": 129,
+    "run_id": 3,
+    "subject_id": 109,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Citi",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:16:37.284164+00:00",
+    "id": 130,
+    "run_id": 4,
+    "subject_id": 113,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "SAP",
+      "subtype": "erp",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:16:37.439042+00:00",
+    "id": 131,
+    "run_id": 4,
+    "subject_id": 114,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BBVA México",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": "https://www.bbva.mx"
+    },
+    "before": {
+      "name": "BBVA MEXICO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:32:51.040477+00:00",
+    "id": 132,
+    "run_id": 5,
+    "subject_id": 18,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "notes": "Protocolos listados en la FAQ de Host to Host (SFTP, WWSS, HTTPS, FTPS), junto con enlaces MPLS o VPN.",
+      "status": "active"
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:32:51.287880+00:00",
+    "id": 133,
+    "run_id": 5,
+    "subject_id": 1,
+    "subject_type": "channel"
+  },
+  {
+    "after": {
+      "name": "Citi",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Citibank N.A. (Sucursal Uruguay)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:33:00.161269+00:00",
+    "id": 134,
+    "run_id": 5,
+    "subject_id": 103,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "notes": "transmisión automática de archivos (AFRD); protocolo no especificado; HTTPS aparece solo como uno de los métodos de seguridad",
+      "status": "active"
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:33:00.611777+00:00",
+    "id": 135,
+    "run_id": 5,
+    "subject_id": 2,
+    "subject_type": "channel"
+  },
+  {
+    "after": {
+      "name": "Banco Sabadell, S.A., Institución de Banca Múltiple",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "SABADELL",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-18T18:33:09.168716+00:00",
+    "id": 136,
+    "run_id": 5,
+    "subject_id": 40,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CONTPAQi® Contabilidad",
+      "subtype": "accounting",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:33:10.654375+00:00",
+    "id": 137,
+    "run_id": 5,
+    "subject_id": 115,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CONTPAQi® Bancos",
+      "subtype": "accounting",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:33:11.417589+00:00",
+    "id": 138,
+    "run_id": 5,
+    "subject_id": 116,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CONTPAQi® Nóminas",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:33:12.663089+00:00",
+    "id": 139,
+    "run_id": 5,
+    "subject_id": 117,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CONTPAQi® Comercial Premium",
+      "subtype": "erp",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:33:14.844407+00:00",
+    "id": 140,
+    "run_id": 5,
+    "subject_id": 118,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CONTPAQi® XML en línea",
+      "subtype": "invoicing",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-18T18:33:18.838517+00:00",
+    "id": 141,
+    "run_id": 5,
+    "subject_id": 119,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 103,
+      "name": "Citibank N.A. (Sucursal Uruguay)",
+      "reason": "unificación por clave (UY, citibank)"
+    },
+    "before": {
+      "merged_id": 113,
+      "name": "Citi"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T14:24:16.399455+00:00",
+    "id": 142,
+    "run_id": 7,
+    "subject_id": 113,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel SAE",
+      "subtype": "erp",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T14:39:25.347966+00:00",
+    "id": 143,
+    "run_id": 9,
+    "subject_id": 120,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "notes": "Integración con la base de datos de Aspel SAE (Firebird o SQL Server según el texto).",
+      "proposito": "desconocido",
+      "status": "active"
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T14:39:33.201423+00:00",
+    "id": 144,
+    "run_id": 9,
+    "subject_id": 3,
+    "subject_type": "channel"
+  },
+  {
+    "after": {
+      "name": "Alegra",
+      "subtype": "invoicing",
+      "tax_id": null,
+      "website": "https://app.alegra.com"
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T14:40:02.087110+00:00",
+    "id": 145,
+    "run_id": 9,
+    "subject_id": 121,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "notes": "API de Alegra con autenticación Basic; el texto no describe extractos ni pagos.",
+      "proposito": "desconocido",
+      "status": "active"
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T14:40:02.221447+00:00",
+    "id": 146,
+    "run_id": 9,
+    "subject_id": 4,
+    "subject_type": "channel"
+  },
+  {
+    "after": {
+      "name": "Banco Central del Uruguay (BCU)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T14:51:11.186002+00:00",
+    "id": 147,
+    "run_id": 11,
+    "subject_id": 122,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "notes": null,
+      "proposito": "desconocido",
+      "status": "active"
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T14:51:11.269267+00:00",
+    "id": 148,
+    "run_id": 11,
+    "subject_id": 5,
+    "subject_type": "channel"
+  },
+  {
+    "after": {
+      "name": "Créditos Directos",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T14:51:26.091911+00:00",
+    "id": 149,
+    "run_id": 11,
+    "subject_id": 123,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CobrosWAP",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T14:51:26.199759+00:00",
+    "id": 150,
+    "run_id": 11,
+    "subject_id": 124,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco Itaú",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Itaú Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:24:52.213368+00:00",
+    "id": 151,
+    "run_id": 18,
+    "subject_id": 98,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "notes": "host to host; protocolo no especificado",
+      "proposito": "desconocido",
+      "status": "active"
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:24:52.337362+00:00",
+    "id": 152,
+    "run_id": 18,
+    "subject_id": 7,
+    "subject_type": "channel"
+  },
+  {
+    "after": {
+      "name": "Banco Bandes Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco BANDES Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:24:52.427560+00:00",
+    "id": 153,
+    "run_id": 18,
+    "subject_id": 111,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Citibank N.A. Sucursal Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Citibank N.A. (Sucursal Uruguay)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:24:52.519646+00:00",
+    "id": 154,
+    "run_id": 18,
+    "subject_id": 103,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "HSBC Bank (Uruguay) S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "HSBC Bank",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:24:52.640421+00:00",
+    "id": 155,
+    "run_id": 18,
+    "subject_id": 104,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco de la Nación Argentina",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco de la Nación Argentina (Sucursal Uruguay)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:24:52.710057+00:00",
+    "id": 156,
+    "run_id": 18,
+    "subject_id": 96,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco de la República Oriental del Uruguay (BROU)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:05.269695+00:00",
+    "id": 157,
+    "run_id": 18,
+    "subject_id": 125,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BBVA",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Bilbao Vizcaya Argentaria Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:25:05.355584+00:00",
+    "id": 158,
+    "run_id": 18,
+    "subject_id": 95,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Scotiabank",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Scotiabank Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:25:05.459234+00:00",
+    "id": 159,
+    "run_id": 18,
+    "subject_id": 109,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Heritage",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banque Heritage (Uruguay) S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:25:05.572384+00:00",
+    "id": 160,
+    "run_id": 18,
+    "subject_id": 100,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Santander",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Santander S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:25:05.626287+00:00",
+    "id": 161,
+    "run_id": 18,
+    "subject_id": 99,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BHU",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Hipotecario del Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:25:05.717525+00:00",
+    "id": 162,
+    "run_id": 18,
+    "subject_id": 97,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Provincia CF BAPRO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:05.846617+00:00",
+    "id": 163,
+    "run_id": 18,
+    "subject_id": 126,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Itaú",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Itaú Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:25:05.925425+00:00",
+    "id": 164,
+    "run_id": 18,
+    "subject_id": 98,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco Bandes Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco BANDES Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:25:06.009881+00:00",
+    "id": 165,
+    "run_id": 18,
+    "subject_id": 111,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Citi",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Citibank N.A. (Sucursal Uruguay)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:25:06.090831+00:00",
+    "id": 166,
+    "run_id": 18,
+    "subject_id": 103,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CONTPAQi Bancos®",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "CONTPAQi® Bancos",
+      "subtype": "accounting",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:25:20.312333+00:00",
+    "id": 167,
+    "run_id": 18,
+    "subject_id": 116,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banorte",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "BANORTE",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:25:20.402009+00:00",
+    "id": 168,
+    "run_id": 18,
+    "subject_id": 13,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:44.837469+00:00",
+    "id": 169,
+    "run_id": 18,
+    "subject_id": 127,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel COI",
+      "subtype": "accounting",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:44.973113+00:00",
+    "id": 170,
+    "run_id": 18,
+    "subject_id": 128,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel NOI",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:45.114514+00:00",
+    "id": 171,
+    "run_id": 18,
+    "subject_id": 129,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel BANCO",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:45.241164+00:00",
+    "id": 172,
+    "run_id": 18,
+    "subject_id": 130,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel CAJA",
+      "subtype": "pos",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:45.380061+00:00",
+    "id": 173,
+    "run_id": 18,
+    "subject_id": 131,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel PROD",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:45.537667+00:00",
+    "id": 174,
+    "run_id": 18,
+    "subject_id": 132,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel FACTURE",
+      "subtype": "invoicing",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:45.685787+00:00",
+    "id": 175,
+    "run_id": 18,
+    "subject_id": 133,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel ADM",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:45.813632+00:00",
+    "id": 176,
+    "run_id": 18,
+    "subject_id": 134,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel SIIGO Nube",
+      "subtype": "accounting",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:45.949428+00:00",
+    "id": 177,
+    "run_id": 18,
+    "subject_id": 135,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Siigo Fiscal",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:46.097547+00:00",
+    "id": 178,
+    "run_id": 18,
+    "subject_id": 136,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BBVA México (Bancomer)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-19T19:25:46.251665+00:00",
+    "id": 179,
+    "run_id": 18,
+    "subject_id": 137,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 120,
+      "name": "Aspel SAE",
+      "reason": "unificación por clave (MX, aspel-siigo-nube)"
+    },
+    "before": {
+      "merged_id": 127,
+      "name": "Aspel"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:46:07.270328+00:00",
+    "id": 180,
+    "run_id": 19,
+    "subject_id": 127,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 120,
+      "name": "Aspel SAE",
+      "reason": "unificación por clave (MX, aspel-siigo-nube)"
+    },
+    "before": {
+      "merged_id": 134,
+      "name": "Aspel ADM"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:46:07.270328+00:00",
+    "id": 181,
+    "run_id": 19,
+    "subject_id": 134,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 120,
+      "name": "Aspel SAE",
+      "reason": "unificación por clave (MX, aspel-siigo-nube)"
+    },
+    "before": {
+      "merged_id": 130,
+      "name": "Aspel BANCO"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:46:07.270328+00:00",
+    "id": 182,
+    "run_id": 19,
+    "subject_id": 130,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 120,
+      "name": "Aspel SAE",
+      "reason": "unificación por clave (MX, aspel-siigo-nube)"
+    },
+    "before": {
+      "merged_id": 131,
+      "name": "Aspel CAJA"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:46:07.270328+00:00",
+    "id": 183,
+    "run_id": 19,
+    "subject_id": 131,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 120,
+      "name": "Aspel SAE",
+      "reason": "unificación por clave (MX, aspel-siigo-nube)"
+    },
+    "before": {
+      "merged_id": 128,
+      "name": "Aspel COI"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:46:07.270328+00:00",
+    "id": 184,
+    "run_id": 19,
+    "subject_id": 128,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 120,
+      "name": "Aspel SAE",
+      "reason": "unificación por clave (MX, aspel-siigo-nube)"
+    },
+    "before": {
+      "merged_id": 133,
+      "name": "Aspel FACTURE"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:46:07.270328+00:00",
+    "id": 185,
+    "run_id": 19,
+    "subject_id": 133,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 120,
+      "name": "Aspel SAE",
+      "reason": "unificación por clave (MX, aspel-siigo-nube)"
+    },
+    "before": {
+      "merged_id": 129,
+      "name": "Aspel NOI"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:46:07.270328+00:00",
+    "id": 186,
+    "run_id": 19,
+    "subject_id": 129,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 120,
+      "name": "Aspel SAE",
+      "reason": "unificación por clave (MX, aspel-siigo-nube)"
+    },
+    "before": {
+      "merged_id": 132,
+      "name": "Aspel PROD"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:46:07.270328+00:00",
+    "id": 187,
+    "run_id": 19,
+    "subject_id": 132,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 120,
+      "name": "Aspel SAE",
+      "reason": "unificación por clave (MX, aspel-siigo-nube)"
+    },
+    "before": {
+      "merged_id": 135,
+      "name": "Aspel SIIGO Nube"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:46:07.270328+00:00",
+    "id": 188,
+    "run_id": 19,
+    "subject_id": 135,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 18,
+      "name": "BBVA MEXICO",
+      "reason": "unificación por clave (MX, bbva-bancomer)"
+    },
+    "before": {
+      "merged_id": 137,
+      "name": "BBVA México (Bancomer)"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:46:07.270328+00:00",
+    "id": 189,
+    "run_id": 19,
+    "subject_id": 137,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 102,
+      "name": "Banco de la República Oriental del Uruguay",
+      "reason": "unificación por clave (UY, de-la-republica-oriental-del-brou)"
+    },
+    "before": {
+      "merged_id": 125,
+      "name": "Banco de la República Oriental del Uruguay (BROU)"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T19:46:07.270328+00:00",
+    "id": 190,
+    "run_id": 19,
+    "subject_id": 125,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Mi Dinero",
+      "nota": "reclasificación manual",
+      "subtype": "card_processor",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Mi Dinero",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T20:12:20.607847+00:00",
+    "id": 191,
+    "run_id": 20,
+    "subject_id": 105,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Oca Blue",
+      "nota": "reclasificación manual",
+      "subtype": "card_processor",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Oca Blue",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T20:12:21.910528+00:00",
+    "id": 192,
+    "run_id": 21,
+    "subject_id": 106,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Prex",
+      "nota": "reclasificación manual",
+      "subtype": "card_processor",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Prex",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T20:12:23.700722+00:00",
+    "id": 193,
+    "run_id": 22,
+    "subject_id": 107,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel SAE",
+      "nota": "reclasificación manual",
+      "subtype": "accounting",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Aspel SIIGO Nube",
+      "subtype": "accounting",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T20:12:25.148711+00:00",
+    "id": 194,
+    "run_id": 23,
+    "subject_id": 135,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Aspel SAE",
+      "nota": "reclasificación manual",
+      "subtype": "erp",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Aspel SAE",
+      "subtype": "accounting",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-19T20:30:11.234324+00:00",
+    "id": 195,
+    "run_id": 24,
+    "subject_id": 135,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "ABITAB",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:52:31.946940+00:00",
+    "id": 196,
+    "run_id": 25,
+    "subject_id": 138,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "MERCADO PAGO W",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.064140+00:00",
+    "id": 197,
+    "run_id": 25,
+    "subject_id": 139,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "MEXPAGO",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.107283+00:00",
+    "id": 198,
+    "run_id": 25,
+    "subject_id": 140,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "NVIO",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.150684+00:00",
+    "id": 199,
+    "run_id": 25,
+    "subject_id": 141,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "PEIBO",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.191710+00:00",
+    "id": 200,
+    "run_id": 25,
+    "subject_id": 142,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "PPBALANCEMX",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.241743+00:00",
+    "id": 201,
+    "run_id": 25,
+    "subject_id": 143,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "SPIN BY OXXO",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.291782+00:00",
+    "id": 202,
+    "run_id": 25,
+    "subject_id": 144,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "STP",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.340126+00:00",
+    "id": 203,
+    "run_id": 25,
+    "subject_id": 145,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "ALTOR",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.389430+00:00",
+    "id": 204,
+    "run_id": 25,
+    "subject_id": 146,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "FINAMEX",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.440073+00:00",
+    "id": 205,
+    "run_id": 25,
+    "subject_id": 147,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "GBM",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.487283+00:00",
+    "id": 206,
+    "run_id": 25,
+    "subject_id": 148,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "KUSPIT",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.538509+00:00",
+    "id": 207,
+    "run_id": 25,
+    "subject_id": 149,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "MASARI",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.586830+00:00",
+    "id": 208,
+    "run_id": 25,
+    "subject_id": 150,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "MONEXCB",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.634588+00:00",
+    "id": 209,
+    "run_id": 25,
+    "subject_id": 151,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "TRF",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.678191+00:00",
+    "id": 210,
+    "run_id": 25,
+    "subject_id": 152,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "VALMEX",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.723548+00:00",
+    "id": 211,
+    "run_id": 25,
+    "subject_id": 153,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "VALUE",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.773337+00:00",
+    "id": 212,
+    "run_id": 25,
+    "subject_id": 154,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "ASP INTEGRA OPC",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.824250+00:00",
+    "id": 213,
+    "run_id": 25,
+    "subject_id": 155,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CREDICAPITAL",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.870744+00:00",
+    "id": 214,
+    "run_id": 25,
+    "subject_id": 156,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CREDICLUB",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.924004+00:00",
+    "id": 215,
+    "run_id": 25,
+    "subject_id": 157,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "FINCOMUN",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:19.966714+00:00",
+    "id": 216,
+    "run_id": 25,
+    "subject_id": 158,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "FONDEADORA",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.016283+00:00",
+    "id": 217,
+    "run_id": 25,
+    "subject_id": 159,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "KLAR",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.064517+00:00",
+    "id": 218,
+    "run_id": 25,
+    "subject_id": 160,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "LIBERTAD",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.112107+00:00",
+    "id": 219,
+    "run_id": 25,
+    "subject_id": 161,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "UNAGRA",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.162899+00:00",
+    "id": 220,
+    "run_id": 25,
+    "subject_id": 162,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "FINCO PAY",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "FINCO PAY, S.A. de C.V.",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:53:20.196616+00:00",
+    "id": 221,
+    "run_id": 25,
+    "subject_id": 83,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "FINTOC",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "FINTOC, S.A. de C.V.",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:53:20.232079+00:00",
+    "id": 222,
+    "run_id": 25,
+    "subject_id": 84,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "TESORED",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.281756+00:00",
+    "id": 223,
+    "run_id": 25,
+    "subject_id": 163,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "TRANSFER DIRECT",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.328272+00:00",
+    "id": 224,
+    "run_id": 25,
+    "subject_id": 164,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CAJA POP MEXICA",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.370906+00:00",
+    "id": 225,
+    "run_id": 25,
+    "subject_id": 165,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CAJA TELEFONIST",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.412214+00:00",
+    "id": 226,
+    "run_id": 25,
+    "subject_id": 166,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "COOPDESARROLLO",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.455836+00:00",
+    "id": 227,
+    "run_id": 25,
+    "subject_id": 167,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "CRISTOBAL COLON",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.496988+00:00",
+    "id": 228,
+    "run_id": 25,
+    "subject_id": 168,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "TRANSFER",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.537976+00:00",
+    "id": 229,
+    "run_id": 25,
+    "subject_id": 169,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "PROFUTURO",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.581354+00:00",
+    "id": 230,
+    "run_id": 25,
+    "subject_id": 170,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "FONDO (FIRA)",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.628707+00:00",
+    "id": 231,
+    "run_id": 25,
+    "subject_id": 171,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "INDEVAL",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:20.677644+00:00",
+    "id": 232,
+    "run_id": 25,
+    "subject_id": 172,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "UALÁ",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "UALA",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:53:36.580425+00:00",
+    "id": 233,
+    "run_id": 25,
+    "subject_id": 44,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "ALBO",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "ALBO",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:53:36.707025+00:00",
+    "id": 234,
+    "run_id": 25,
+    "subject_id": 53,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BABIEN",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "BABIEN",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:53:36.853527+00:00",
+    "id": 235,
+    "run_id": 25,
+    "subject_id": 47,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BBVA MÉXICO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "BBVA MEXICO",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:53:37.140962+00:00",
+    "id": 236,
+    "run_id": 25,
+    "subject_id": 137,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "INTERCAM",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": null,
+    "change_type": "added",
+    "detected_at": "2026-11-20T17:53:37.415358+00:00",
+    "id": 237,
+    "run_id": 25,
+    "subject_id": 173,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "VE POR MÁS",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "VE POR MAS",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:53:37.683216+00:00",
+    "id": 238,
+    "run_id": 25,
+    "subject_id": 45,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "STP",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "STP",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:53:37.786759+00:00",
+    "id": 239,
+    "run_id": 25,
+    "subject_id": 145,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco Bilbao Vizcaya Argentaria",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Bilbao Vizcaya Argentaria Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:44.664124+00:00",
+    "id": 240,
+    "run_id": 25,
+    "subject_id": 95,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco de la Nación Argentina",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco de la Nación Argentina (Sucursal Uruguay)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:44.764818+00:00",
+    "id": 241,
+    "run_id": 25,
+    "subject_id": 96,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Itaú",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Itaú Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:44.892162+00:00",
+    "id": 242,
+    "run_id": 25,
+    "subject_id": 98,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco Santander",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Santander S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:44.971329+00:00",
+    "id": 243,
+    "run_id": 25,
+    "subject_id": 99,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banque Heritage",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banque Heritage (Uruguay) S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:45.062815+00:00",
+    "id": 244,
+    "run_id": 25,
+    "subject_id": 100,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Bapro",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Bapro",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:45.158531+00:00",
+    "id": 245,
+    "run_id": 25,
+    "subject_id": 101,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco de la República Oriental del Uruguay (BROU)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco de la República Oriental del Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:45.252118+00:00",
+    "id": 246,
+    "run_id": 25,
+    "subject_id": 125,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Citibank N.A. Sucursal",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Citibank N.A. (Sucursal Uruguay)",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:45.571499+00:00",
+    "id": 247,
+    "run_id": 25,
+    "subject_id": 103,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Mi Dinero",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Mi Dinero",
+      "subtype": "card_processor",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:45.748070+00:00",
+    "id": 248,
+    "run_id": 25,
+    "subject_id": 105,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "OCA Blue",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Oca Blue",
+      "subtype": "card_processor",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:45.821151+00:00",
+    "id": 249,
+    "run_id": 25,
+    "subject_id": 106,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Prex",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Prex",
+      "subtype": "card_processor",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:45.891969+00:00",
+    "id": 250,
+    "run_id": 25,
+    "subject_id": 107,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Scotiabank",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Scotiabank Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:46.016959+00:00",
+    "id": 251,
+    "run_id": 25,
+    "subject_id": 109,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Banco ITAU",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco Itaú Uruguay S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:46.090348+00:00",
+    "id": 252,
+    "run_id": 25,
+    "subject_id": 98,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "BROU - Banco de la República Oriental del Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Banco de la República Oriental del Uruguay",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:46.222880+00:00",
+    "id": 253,
+    "run_id": 25,
+    "subject_id": 125,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "HSBC Bank",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "HSBC Bank (Uruguay) S.A.",
+      "subtype": "bank",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T17:54:46.279139+00:00",
+    "id": 254,
+    "run_id": 25,
+    "subject_id": 104,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Mi Dinero",
+      "nota": "reclasificación manual",
+      "subtype": "card_processor",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Mi Dinero",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T18:24:57.739800+00:00",
+    "id": 255,
+    "run_id": 26,
+    "subject_id": 105,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "OCA Blue",
+      "nota": "reclasificación manual",
+      "subtype": "card_processor",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "OCA Blue",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T18:25:06.740904+00:00",
+    "id": 256,
+    "run_id": 27,
+    "subject_id": 106,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Prex",
+      "nota": "reclasificación manual",
+      "subtype": "card_processor",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "Prex",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T18:25:17.143727+00:00",
+    "id": 257,
+    "run_id": 28,
+    "subject_id": 107,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 71,
+      "name": "Monex Casa de Bolsa, S.A. de C.V.",
+      "reason": "unificación por clave (MX, monex-casa-de-bolsa)"
+    },
+    "before": {
+      "merged_id": 151,
+      "name": "MONEXCB"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T18:37:24.312637+00:00",
+    "id": 258,
+    "run_id": 29,
+    "subject_id": 151,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 145,
+      "name": "STP",
+      "reason": "unificación por clave (MX, sistema-de-transferencias-y-pagos-stp)"
+    },
+    "before": {
+      "merged_id": 65,
+      "name": "Sistema de Transferencias y Pagos STP, S.A. de C.V."
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T18:37:24.312637+00:00",
+    "id": 259,
+    "run_id": 29,
+    "subject_id": 65,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 86,
+      "name": "Transfer Directo México, S.A. de C.V.",
+      "reason": "unificación por clave (MX, transfer-directo)"
+    },
+    "before": {
+      "merged_id": 164,
+      "name": "TRANSFER DIRECT"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T18:37:24.312637+00:00",
+    "id": 260,
+    "run_id": 29,
+    "subject_id": 164,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "canonical_id": 72,
+      "name": "TRF Casa de Bolsa, S.A. de C.V.",
+      "reason": "unificación por clave (MX, trf-casa-de-bolsa)"
+    },
+    "before": {
+      "merged_id": 152,
+      "name": "TRF"
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T18:37:24.312637+00:00",
+    "id": 261,
+    "run_id": 29,
+    "subject_id": 152,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Monex Casa de Bolsa, S.A. de C.V.",
+      "nota": "reclasificación manual",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "MONEXCB",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T18:42:00.441633+00:00",
+    "id": 262,
+    "run_id": 30,
+    "subject_id": 71,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "TRF Casa de Bolsa, S.A. de C.V.",
+      "nota": "reclasificación manual",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "TRF",
+      "subtype": "other",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T18:42:11.277785+00:00",
+    "id": 263,
+    "run_id": 31,
+    "subject_id": 72,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Transfer Directo México, S.A. de C.V.",
+      "nota": "reclasificación manual",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "TRANSFER DIRECT",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T18:42:29.694834+00:00",
+    "id": 264,
+    "run_id": 32,
+    "subject_id": 86,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "Sistema de Transferencias y Pagos STP, S.A. de C.V.",
+      "nota": "reclasificación manual",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "STP",
+      "subtype": "wallet",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T18:42:40.251643+00:00",
+    "id": 265,
+    "run_id": 33,
+    "subject_id": 145,
+    "subject_type": "counterparty"
+  },
+  {
+    "after": {
+      "name": "FINTOC, S.A. de C.V.",
+      "nota": "reclasificación manual",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "before": {
+      "name": "FINTOC",
+      "subtype": "fintech",
+      "tax_id": null,
+      "website": null
+    },
+    "change_type": "modified",
+    "detected_at": "2026-11-20T19:35:37.364445+00:00",
+    "id": 266,
+    "run_id": 34,
+    "subject_id": 84,
+    "subject_type": "counterparty"
+  }
+]

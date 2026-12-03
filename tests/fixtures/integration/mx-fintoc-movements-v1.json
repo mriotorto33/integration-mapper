@@ -1,0 +1,166 @@
+{
+  "base_url": {
+    "value": "https://api.fintoc.com",
+    "quote": "Base URL https://api.fintoc.com",
+    "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+  },
+  "authentication": {
+    "value": "API key en header Authorization",
+    "quote": "Authenticate by sending your API key in the Authorization header.",
+    "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/v1/accounts/{id}/movements",
+      "quote": "GET /v1/accounts/{id}/movements",
+      "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md",
+      "parametros": [
+        {
+          "nombre": "link_token",
+          "ubicacion": "query",
+          "obligatorio": "true",
+          "tipo": "string",
+          "descripcion": "Link token for the bank connection.",
+          "quote": "link_token (string, required): the link token for the bank connection.",
+          "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+        },
+        {
+          "nombre": "since",
+          "ubicacion": "query",
+          "obligatorio": "false",
+          "tipo": "string",
+          "descripcion": "ISO 8601 start date.",
+          "quote": "since (string, optional): ISO 8601 start date for movements.",
+          "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+        },
+        {
+          "nombre": "until",
+          "ubicacion": "query",
+          "obligatorio": "false",
+          "tipo": "string",
+          "descripcion": "ISO 8601 end date.",
+          "quote": "until (string, optional): ISO 8601 end date for movements.",
+          "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+        },
+        {
+          "nombre": "updated_since",
+          "ubicacion": "query",
+          "obligatorio": "false",
+          "tipo": "string",
+          "descripcion": "ISO 8601 filter for updated movements.",
+          "quote": "updated_since (string, optional): ISO 8601 filter for updated movements.",
+          "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+        },
+        {
+          "nombre": "per_page",
+          "ubicacion": "query",
+          "obligatorio": "false",
+          "tipo": "integer",
+          "descripcion": "Records per page, default 30, max 300.",
+          "quote": "per_page (integer, optional): Number of records per page, default 30, maximum 300.",
+          "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+        },
+        {
+          "nombre": "page",
+          "ubicacion": "query",
+          "obligatorio": "false",
+          "tipo": "integer",
+          "descripcion": "Page number from 1.",
+          "quote": "page (integer, optional): Page number, starting at 1.",
+          "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+        },
+        {
+          "nombre": "confirmed_only",
+          "ubicacion": "query",
+          "obligatorio": "false",
+          "tipo": "boolean",
+          "descripcion": "Only confirmed movements.",
+          "quote": "confirmed_only (boolean, optional): Return only confirmed movements.",
+          "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+        }
+      ],
+      "campos_respuesta": [
+        {
+          "nombre": "id",
+          "tipo": "string",
+          "descripcion": "unique movement identifier",
+          "quote": "id (string): unique movement identifier",
+          "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+        },
+        {
+          "nombre": "amount",
+          "tipo": "integer",
+          "descripcion": "amount in the smallest currency unit",
+          "quote": "amount (integer): amount in the smallest currency unit",
+          "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+        },
+        {
+          "nombre": "currency",
+          "tipo": "string",
+          "descripcion": "ISO 4217 currency code",
+          "quote": "currency (string): ISO 4217 currency code",
+          "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "assertions": [
+      {
+        "value": "Link header rel=next",
+        "quote": "Pagination uses the Link response header with rel=\"next\".",
+        "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+      },
+      {
+        "value": "X-Total-Count header",
+        "quote": "The X-Total-Count header indicates the total number of items.",
+        "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+      }
+    ]
+  },
+  "rate_limits": {
+    "value": "desconocido",
+    "quote": "",
+    "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+  },
+  "error_handling": {
+    "assertions": [
+      {
+        "value": "400 Bad Request invalid parameters",
+        "quote": "400 Bad Request is returned when query parameters are invalid.",
+        "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+      },
+      {
+        "value": "401 Unauthorized invalid API key",
+        "quote": "401 Unauthorized is returned when the API key is invalid.",
+        "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+      },
+      {
+        "value": "402 Payment Required",
+        "quote": "402 Payment Required when billing is required.",
+        "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+      },
+      {
+        "value": "403 Forbidden",
+        "quote": "403 Forbidden when access is denied.",
+        "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+      },
+      {
+        "value": "404 Not Found",
+        "quote": "404 Not Found when the account or resource does not exist.",
+        "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+      },
+      {
+        "value": "Inventado sin cita",
+        "quote": "Este código HTTP no figura en esta página.",
+        "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+      }
+    ]
+  },
+  "idempotency": {
+    "value": "no documentada",
+    "quote": "",
+    "source_url": "https://docs.fintoc.com/api/movements-api/movements/movements-list.md"
+  }
+}

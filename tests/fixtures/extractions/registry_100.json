@@ -1,0 +1,802 @@
+[
+  {
+    "name": "Banco Lista 1",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 1",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 2",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 2",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 3",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 3",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 4",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 4",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 5",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 5",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 6",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 6",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 7",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 7",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 8",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 8",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 9",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 9",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 10",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 10",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 11",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 11",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 12",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 12",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 13",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 13",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 14",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 14",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 15",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 15",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 16",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 16",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 17",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 17",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 18",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 18",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 19",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 19",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 20",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 20",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 21",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 21",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 22",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 22",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 23",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 23",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 24",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 24",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 25",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 25",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 26",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 26",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 27",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 27",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 28",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 28",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 29",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 29",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 30",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 30",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 31",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 31",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 32",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 32",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 33",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 33",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 34",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 34",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 35",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 35",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 36",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 36",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 37",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 37",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 38",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 38",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 39",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 39",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 40",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 40",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 41",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 41",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 42",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 42",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 43",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 43",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 44",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 44",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 45",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 45",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 46",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 46",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 47",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 47",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 48",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 48",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 49",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 49",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 50",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 50",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 51",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 51",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 52",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 52",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 53",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 53",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 54",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 54",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 55",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 55",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 56",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 56",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 57",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 57",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 58",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 58",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 59",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 59",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 60",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 60",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 61",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 61",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 62",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 62",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 63",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 63",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 64",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 64",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 65",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 65",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 66",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 66",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 67",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 67",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 68",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 68",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 69",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 69",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 70",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 70",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 71",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 71",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 72",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 72",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 73",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 73",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 74",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 74",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 75",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 75",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 76",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 76",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 77",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 77",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 78",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 78",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 79",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 79",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 80",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 80",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 81",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 81",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 82",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 82",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 83",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 83",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 84",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 84",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 85",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 85",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 86",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 86",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 87",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 87",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 88",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 88",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 89",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 89",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 90",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 90",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 91",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 91",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 92",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 92",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 93",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 93",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 94",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 94",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 95",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 95",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 96",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 96",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 97",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 97",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 98",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 98",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 99",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 99",
+    "channels": []
+  },
+  {
+    "name": "Banco Lista 100",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Lista 100",
+    "channels": []
+  }
+]

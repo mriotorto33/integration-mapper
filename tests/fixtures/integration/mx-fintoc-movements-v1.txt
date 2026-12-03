@@ -1,0 +1,33 @@
+# List account movements
+
+Base URL https://api.fintoc.com
+
+GET /v1/accounts/{id}/movements
+
+The path parameter {id} is the account id.
+
+Authenticate by sending your API key in the Authorization header.
+
+Query parameters:
+- link_token (string, required): the link token for the bank connection.
+- since (string, optional): ISO 8601 start date for movements.
+- until (string, optional): ISO 8601 end date for movements.
+- updated_since (string, optional): ISO 8601 filter for updated movements.
+- per_page (integer, optional): Number of records per page, default 30, maximum 300.
+- page (integer, optional): Page number, starting at 1.
+- confirmed_only (boolean, optional): Return only confirmed movements.
+
+Pagination uses the Link response header with rel="next". The X-Total-Count header indicates the total number of items.
+
+400 Bad Request is returned when query parameters are invalid.
+401 Unauthorized is returned when the API key is invalid.
+402 Payment Required when billing is required.
+403 Forbidden when access is denied.
+404 Not Found when the account or resource does not exist.
+
+Each movement object includes:
+- id (string): unique movement identifier
+- amount (integer): amount in the smallest currency unit
+- currency (string): ISO 4217 currency code
+- description (string): movement description
+- post_date (string): posting date in ISO 8601

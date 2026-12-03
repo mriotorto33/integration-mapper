@@ -1,0 +1,15 @@
+sources:
+  - id: probe-registry
+    country: UY
+    kind: registry
+    priority: 1
+    url: https://fixture.local/probe-registry
+    expect_markers:
+      - instituciones financieras
+    notes: fixture
+  - id: probe-low-priority
+    country: MX
+    kind: evidence
+    priority: 2
+    url: https://fixture.local/probe-skip
+    notes: no debe sondearse con max-priority 1

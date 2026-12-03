@@ -1,0 +1,10 @@
+{
+  "https://fixture.local/uy-bank": "demo_uy",
+  "https://fixture.local/uy-bank-v2": "demo_uy_v2",
+  "https://fixture.local/spei-participantes": "spei_participantes_20",
+  "https://fixture.local/prompt-v2-list": "prompt_v2_list_no_channels",
+  "https://fixture.local/prompt-v2-empty": "prompt_v2_empty",
+  "https://fixture.local/prompt-v2-spei-infra": "prompt_v2_spei_infra",
+  "https://fixture.local/prompt-v2-invented": "prompt_v2_invented_quote",
+  "https://fixture.local/prompt-v2-registry-100": "registry_100"
+}

@@ -1,0 +1,267 @@
+id,run_id,subject_type,subject_id,change_type,before,after,detected_at
+1,1,counterparty,1,added,,"{""name"": ""ACTINVER"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:55.067153+00:00
+2,1,counterparty,2,added,,"{""name"": ""AFIRME"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:55.145208+00:00
+3,1,counterparty,3,added,,"{""name"": ""AZTECA"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:55.216672+00:00
+4,1,counterparty,4,added,,"{""name"": ""BAJIO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:55.286203+00:00
+5,1,counterparty,5,added,,"{""name"": ""BANAMEX"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:55.368999+00:00
+6,1,counterparty,6,added,,"{""name"": ""BANCO COVALTO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:55.460244+00:00
+7,1,counterparty,7,added,,"{""name"": ""BANCO S3"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:55.576959+00:00
+8,1,counterparty,8,added,,"{""name"": ""BANCOPPEL"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:55.667028+00:00
+9,1,counterparty,9,added,,"{""name"": ""BANCREA"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:55.759583+00:00
+10,1,counterparty,10,added,,"{""name"": ""BANK OF AMERICA"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:55.858214+00:00
+11,1,counterparty,11,added,,"{""name"": ""BANK OF CHINA"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:55.984811+00:00
+12,1,counterparty,12,added,,"{""name"": ""BANKAOOL"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:56.110787+00:00
+13,1,counterparty,13,added,,"{""name"": ""BANORTE"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:56.211439+00:00
+14,1,counterparty,14,added,,"{""name"": ""BANREGIO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:56.295105+00:00
+15,1,counterparty,15,added,,"{""name"": ""BANSI"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:56.378814+00:00
+16,1,counterparty,16,added,,"{""name"": ""BARCLAYS"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:56.488494+00:00
+17,1,counterparty,17,added,,"{""name"": ""BBASE"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:56.563758+00:00
+18,1,counterparty,18,added,,"{""name"": ""BBVA MEXICO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:56.648795+00:00
+19,1,counterparty,19,added,,"{""name"": ""BMONEX"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:56.745841+00:00
+20,1,counterparty,20,added,,"{""name"": ""CITI MEXICO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:56.824135+00:00
+21,1,counterparty,21,added,,"{""name"": ""COMPARTAMOS"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:56.895719+00:00
+22,1,counterparty,22,added,,"{""name"": ""CONSUBANCO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:56.976457+00:00
+23,1,counterparty,23,added,,"{""name"": ""DONDE"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:57.052325+00:00
+24,1,counterparty,24,added,,"{""name"": ""HEY BANCO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:57.129697+00:00
+25,1,counterparty,25,added,,"{""name"": ""HSBC"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:57.189665+00:00
+26,1,counterparty,26,added,,"{""name"": ""ICBC"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:57.268720+00:00
+27,1,counterparty,27,added,,"{""name"": ""INBURSA"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:57.356405+00:00
+28,1,counterparty,28,added,,"{""name"": ""INMOBILIARIO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:57.450857+00:00
+29,1,counterparty,29,added,,"{""name"": ""INTERCAM BANCO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:57.558318+00:00
+30,1,counterparty,30,added,,"{""name"": ""INVEX"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:57.638291+00:00
+31,1,counterparty,31,added,,"{""name"": ""JP MORGAN"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:57.751181+00:00
+32,1,counterparty,32,added,,"{""name"": ""KAPITAL"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:57.853777+00:00
+33,1,counterparty,33,added,,"{""name"": ""MIFEL"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:57.937801+00:00
+34,1,counterparty,34,added,,"{""name"": ""MIZUHO BANK"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:58.035283+00:00
+35,1,counterparty,35,added,,"{""name"": ""MUFG"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:58.138287+00:00
+36,1,counterparty,36,added,,"{""name"": ""MULTIVA BANCO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:58.238876+00:00
+37,1,counterparty,37,added,,"{""name"": ""NUBANK"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:58.322677+00:00
+38,1,counterparty,38,added,,"{""name"": ""PAGATODO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:58.418119+00:00
+39,1,counterparty,39,added,,"{""name"": ""REVOLUT BANK"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:58.520524+00:00
+40,1,counterparty,40,added,,"{""name"": ""SABADELL"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:58.601876+00:00
+41,1,counterparty,41,added,,"{""name"": ""SANTANDER"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:59.022952+00:00
+42,1,counterparty,42,added,,"{""name"": ""SCOTIABANK"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:12:59.220139+00:00
+43,1,counterparty,43,added,,"{""name"": ""SHINHAN"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:00.194105+00:00
+44,1,counterparty,44,added,,"{""name"": ""UALA"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:00.678721+00:00
+45,1,counterparty,45,added,,"{""name"": ""VE POR MAS"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:00.771054+00:00
+46,1,counterparty,46,added,,"{""name"": ""VOLKSWAGEN"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:00.831364+00:00
+47,1,counterparty,47,added,,"{""name"": ""BABIEN"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:00.886301+00:00
+48,1,counterparty,48,added,,"{""name"": ""BANCOMEXT"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:00.976507+00:00
+49,1,counterparty,49,added,,"{""name"": ""BANJERCITO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.024712+00:00
+50,1,counterparty,50,added,,"{""name"": ""BANOBRAS"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.089410+00:00
+51,1,counterparty,51,added,,"{""name"": ""HIPOTECARIA FED"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.138848+00:00
+52,1,counterparty,52,added,,"{""name"": ""NAFIN"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.194869+00:00
+53,1,counterparty,53,added,,"{""name"": ""ALBO"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.255310+00:00
+54,1,counterparty,54,added,,"{""name"": ""ARCUS FI"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.343617+00:00
+55,1,counterparty,55,added,,"{""name"": ""CASHI CUENTA"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.469381+00:00
+56,1,counterparty,56,added,,"{""name"": ""CLIP"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.575133+00:00
+57,1,counterparty,57,added,,"{""name"": ""CUENCA"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.649062+00:00
+58,1,counterparty,58,added,,"{""name"": ""DEP Y PAG DIG"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.702756+00:00
+59,1,counterparty,59,added,,"{""name"": ""MercadoLibre, S.A. de C.V."", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.758116+00:00
+60,1,counterparty,60,added,,"{""name"": ""MexPago Transacciones, S.A.P.I. de C.V."", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.811876+00:00
+61,1,counterparty,61,added,,"{""name"": ""NVIO Pagos México, S.A.P.I. de C.V."", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.856923+00:00
+62,1,counterparty,62,added,,"{""name"": ""Peibo Fintech, S.A.P.I. de C.V."", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.901980+00:00
+63,1,counterparty,63,added,,"{""name"": ""PayPal Payments México, S.A.P.I. de C.V."", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:01.951062+00:00
+64,1,counterparty,64,added,,"{""name"": ""Compropago, S.A. de C.V."", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.000836+00:00
+65,1,counterparty,65,added,,"{""name"": ""Sistema de Transferencias y Pagos STP, S.A. de C.V."", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.053837+00:00
+66,1,counterparty,66,added,,"{""name"": ""Altor Casa de Bolsa, S.A. de C.V."", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.108755+00:00
+67,1,counterparty,67,added,,"{""name"": ""Casa de Bolsa Finamex, S.A.B. de C.V."", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.163241+00:00
+68,1,counterparty,68,added,,"{""name"": ""Grupo Bursátil Mexicano, S.A. de C.V., Casa de Bolsa"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.216321+00:00
+69,1,counterparty,69,added,,"{""name"": ""Kuspit Casa de Bolsa, S.A. de C.V."", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.263797+00:00
+70,1,counterparty,70,added,,"{""name"": ""Masari Casa de Bolsa, S.A."", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.313440+00:00
+71,1,counterparty,71,added,,"{""name"": ""Monex Casa de Bolsa, S.A. de C.V."", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.368983+00:00
+72,1,counterparty,72,added,,"{""name"": ""TRF Casa de Bolsa, S.A. de C.V."", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.438548+00:00
+73,1,counterparty,73,added,,"{""name"": ""Valores Mexicanos Casa de Bolsa, S.A. de C.V."", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.494916+00:00
+74,1,counterparty,74,added,,"{""name"": ""Value, S.A. de C.V., Casa de Bolsa, Value Grupo Financiero"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.551782+00:00
+75,1,counterparty,75,added,,"{""name"": ""Opciones Empresariales del Noreste, S.A. de C.V., Sociedad Financiera Popular"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.610916+00:00
+76,1,counterparty,76,added,,"{""name"": ""Solución Asea, S.A. de C.V., Sociedad Financiera Popular"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.670797+00:00
+77,1,counterparty,77,added,,"{""name"": ""Crediclub, S.A. de C.V., Sociedad Financiera Popular"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.781095+00:00
+78,1,counterparty,78,added,,"{""name"": ""Fincomún Servicios Financieros, S.A. de C.V., Sociedad Financiera Popular"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.839488+00:00
+79,1,counterparty,79,added,,"{""name"": ""Fondea Technologies, S.A. de C.V., Sociedad Financiera Popular"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.896647+00:00
+80,1,counterparty,80,added,,"{""name"": ""KLAR TECHNOLOGIES, S.A. DE C.V., Sociedad Financiera Popular"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:02.944718+00:00
+81,1,counterparty,81,added,,"{""name"": ""Libertad Servicios Financieros, S.A. de C.V., Sociedad Financiera Popular"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.002175+00:00
+82,1,counterparty,82,added,,"{""name"": ""Unagra, S.A. de C.V., Sociedad Financiera Popular"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.054770+00:00
+83,1,counterparty,83,added,,"{""name"": ""FINCO PAY, S.A. de C.V."", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.111843+00:00
+84,1,counterparty,84,added,,"{""name"": ""FINTOC, S.A. de C.V."", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.161379+00:00
+85,1,counterparty,85,added,,"{""name"": ""Cobre Technology, S.A. de C.V."", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.215761+00:00
+86,1,counterparty,86,added,,"{""name"": ""Transfer Directo México, S.A. de C.V."", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.269960+00:00
+87,1,counterparty,87,added,,"{""name"": ""Caja Popular Mexicana, S.C. de A.P. de R.L. de C.V."", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.370556+00:00
+88,1,counterparty,88,added,,"{""name"": ""Caja de Ahorro de los Telefonistas, S.C. de A.P. de R.L. de C.V."", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.433417+00:00
+89,1,counterparty,89,added,,"{""name"": ""Coopdesarrollo, S.C. de A.P. de R.L. de C.V."", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.491531+00:00
+90,1,counterparty,90,added,,"{""name"": ""Caja Popular Cristóbal Colón, S.C. de R.L. de C.V."", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.544147+00:00
+91,1,counterparty,91,added,,"{""name"": ""Operadora de Pagos Móviles México, S.A. de C.V."", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.593009+00:00
+92,1,counterparty,92,added,,"{""name"": ""Profuturo Afore, S.A. de C.V."", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.647920+00:00
+93,1,counterparty,93,added,,"{""name"": ""Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.708356+00:00
+94,1,counterparty,94,added,,"{""name"": ""Indeval, S.A. de C.V. Institución para el Depósito de Valores"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:03.766143+00:00
+95,2,counterparty,95,added,,"{""name"": ""Banco Bilbao Vizcaya Argentaria"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:21.620074+00:00
+96,2,counterparty,96,added,,"{""name"": ""Banco de la Nación Argentina"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:21.727128+00:00
+97,2,counterparty,97,added,,"{""name"": ""Banco Hipotecario del Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:21.830508+00:00
+98,2,counterparty,98,added,,"{""name"": ""Banco ITAU"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:21.930563+00:00
+99,2,counterparty,99,added,,"{""name"": ""Banco Santander"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:22.030792+00:00
+100,2,counterparty,100,added,,"{""name"": ""Banque Heritage"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:22.562663+00:00
+101,2,counterparty,101,added,,"{""name"": ""Bapro"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:22.773164+00:00
+102,2,counterparty,102,added,,"{""name"": ""BROU - Banco de la República Oriental del Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:22.988914+00:00
+103,2,counterparty,103,added,,"{""name"": ""Citibank N.A. Sucursal"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:23.126777+00:00
+104,2,counterparty,104,added,,"{""name"": ""HSBC Bank"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:23.246250+00:00
+105,2,counterparty,105,added,,"{""name"": ""Mi Dinero"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:23.360665+00:00
+106,2,counterparty,106,added,,"{""name"": ""Oca Blue"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:23.441803+00:00
+107,2,counterparty,107,added,,"{""name"": ""Prex"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:23.520126+00:00
+108,2,counterparty,108,added,,"{""name"": ""Redpagos"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:23.609665+00:00
+109,2,counterparty,109,added,,"{""name"": ""Scotiabank"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:23.712356+00:00
+110,2,counterparty,102,modified,"{""name"": ""BROU - Banco de la República Oriental del Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""BROU"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:23.791279+00:00
+111,2,counterparty,97,modified,"{""name"": ""Banco Hipotecario del Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""BHU"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:23.878729+00:00
+112,2,counterparty,98,modified,"{""name"": ""Banco ITAU"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Itau"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:23.959973+00:00
+113,2,counterparty,99,modified,"{""name"": ""Banco Santander"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Santander"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:24.037773+00:00
+114,2,counterparty,100,modified,"{""name"": ""Banque Heritage"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Heritage"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:24.144353+00:00
+115,2,counterparty,103,modified,"{""name"": ""Citibank N.A. Sucursal"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Citibank"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:24.232023+00:00
+116,2,counterparty,110,added,,"{""name"": ""HSBC"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:24.312713+00:00
+117,2,counterparty,96,modified,"{""name"": ""Banco de la Nación Argentina"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Nacion"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:24.395334+00:00
+118,2,counterparty,95,modified,"{""name"": ""Banco Bilbao Vizcaya Argentaria"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""BBVA"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:13:24.489228+00:00
+119,3,counterparty,102,modified,"{""name"": ""BROU"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco de la República Oriental del Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:14:14.865879+00:00
+120,3,counterparty,97,modified,"{""name"": ""BHU"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco Hipotecario del Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:14:14.904083+00:00
+121,3,counterparty,111,added,,"{""name"": ""Banco BANDES Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:14:14.976804+00:00
+122,3,counterparty,95,modified,"{""name"": ""BBVA"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco Bilbao Vizcaya Argentaria Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:14:15.024744+00:00
+123,3,counterparty,112,added,,"{""name"": ""Banco BTG Pactual Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:14:15.127667+00:00
+124,3,counterparty,96,modified,"{""name"": ""Nacion"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco de la Nación Argentina (Sucursal Uruguay)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:14:15.205870+00:00
+125,3,counterparty,98,modified,"{""name"": ""Itau"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco Itaú Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:14:15.262236+00:00
+126,3,counterparty,99,modified,"{""name"": ""Santander"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco Santander S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:14:15.365221+00:00
+127,3,counterparty,100,modified,"{""name"": ""Heritage"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banque Heritage (Uruguay) S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:14:15.454987+00:00
+128,3,counterparty,103,modified,"{""name"": ""Citibank"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Citibank N.A. (Sucursal Uruguay)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:14:15.564559+00:00
+129,3,counterparty,109,modified,"{""name"": ""Scotiabank"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Scotiabank Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:14:15.615509+00:00
+130,4,counterparty,113,added,,"{""name"": ""Citi"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:16:37.284164+00:00
+131,4,counterparty,114,added,,"{""name"": ""SAP"", ""subtype"": ""erp"", ""tax_id"": null, ""website"": null}",2026-11-18T18:16:37.439042+00:00
+132,5,counterparty,18,modified,"{""name"": ""BBVA MEXICO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""BBVA México"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": ""https://www.bbva.mx""}",2026-11-18T18:32:51.040477+00:00
+133,5,channel,1,added,,"{""notes"": ""Protocolos listados en la FAQ de Host to Host (SFTP, WWSS, HTTPS, FTPS), junto con enlaces MPLS o VPN."", ""status"": ""active""}",2026-11-18T18:32:51.287880+00:00
+134,5,counterparty,103,modified,"{""name"": ""Citibank N.A. (Sucursal Uruguay)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Citi"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:33:00.161269+00:00
+135,5,channel,2,added,,"{""notes"": ""transmisión automática de archivos (AFRD); protocolo no especificado; HTTPS aparece solo como uno de los métodos de seguridad"", ""status"": ""active""}",2026-11-18T18:33:00.611777+00:00
+136,5,counterparty,40,modified,"{""name"": ""SABADELL"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco Sabadell, S.A., Institución de Banca Múltiple"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-18T18:33:09.168716+00:00
+137,5,counterparty,115,added,,"{""name"": ""CONTPAQi® Contabilidad"", ""subtype"": ""accounting"", ""tax_id"": null, ""website"": null}",2026-11-18T18:33:10.654375+00:00
+138,5,counterparty,116,added,,"{""name"": ""CONTPAQi® Bancos"", ""subtype"": ""accounting"", ""tax_id"": null, ""website"": null}",2026-11-18T18:33:11.417589+00:00
+139,5,counterparty,117,added,,"{""name"": ""CONTPAQi® Nóminas"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-18T18:33:12.663089+00:00
+140,5,counterparty,118,added,,"{""name"": ""CONTPAQi® Comercial Premium"", ""subtype"": ""erp"", ""tax_id"": null, ""website"": null}",2026-11-18T18:33:14.844407+00:00
+141,5,counterparty,119,added,,"{""name"": ""CONTPAQi® XML en línea"", ""subtype"": ""invoicing"", ""tax_id"": null, ""website"": null}",2026-11-18T18:33:18.838517+00:00
+142,7,counterparty,113,modified,"{""merged_id"": 113, ""name"": ""Citi""}","{""canonical_id"": 103, ""name"": ""Citibank N.A. (Sucursal Uruguay)"", ""reason"": ""unificación por clave (UY, citibank)""}",2026-11-19T14:24:16.399455+00:00
+143,9,counterparty,120,added,,"{""name"": ""Aspel SAE"", ""subtype"": ""erp"", ""tax_id"": null, ""website"": null}",2026-11-19T14:39:25.347966+00:00
+144,9,channel,3,added,,"{""notes"": ""Integración con la base de datos de Aspel SAE (Firebird o SQL Server según el texto)."", ""proposito"": ""desconocido"", ""status"": ""active""}",2026-11-19T14:39:33.201423+00:00
+145,9,counterparty,121,added,,"{""name"": ""Alegra"", ""subtype"": ""invoicing"", ""tax_id"": null, ""website"": ""https://app.alegra.com""}",2026-11-19T14:40:02.087110+00:00
+146,9,channel,4,added,,"{""notes"": ""API de Alegra con autenticación Basic; el texto no describe extractos ni pagos."", ""proposito"": ""desconocido"", ""status"": ""active""}",2026-11-19T14:40:02.221447+00:00
+147,11,counterparty,122,added,,"{""name"": ""Banco Central del Uruguay (BCU)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T14:51:11.186002+00:00
+148,11,channel,5,added,,"{""notes"": null, ""proposito"": ""desconocido"", ""status"": ""active""}",2026-11-19T14:51:11.269267+00:00
+149,11,counterparty,123,added,,"{""name"": ""Créditos Directos"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-19T14:51:26.091911+00:00
+150,11,counterparty,124,added,,"{""name"": ""CobrosWAP"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-19T14:51:26.199759+00:00
+151,18,counterparty,98,modified,"{""name"": ""Banco Itaú Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco Itaú"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:24:52.213368+00:00
+152,18,channel,7,added,,"{""notes"": ""host to host; protocolo no especificado"", ""proposito"": ""desconocido"", ""status"": ""active""}",2026-11-19T19:24:52.337362+00:00
+153,18,counterparty,111,modified,"{""name"": ""Banco BANDES Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco Bandes Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:24:52.427560+00:00
+154,18,counterparty,103,modified,"{""name"": ""Citibank N.A. (Sucursal Uruguay)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Citibank N.A. Sucursal Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:24:52.519646+00:00
+155,18,counterparty,104,modified,"{""name"": ""HSBC Bank"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""HSBC Bank (Uruguay) S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:24:52.640421+00:00
+156,18,counterparty,96,modified,"{""name"": ""Banco de la Nación Argentina (Sucursal Uruguay)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco de la Nación Argentina"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:24:52.710057+00:00
+157,18,counterparty,125,added,,"{""name"": ""Banco de la República Oriental del Uruguay (BROU)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:05.269695+00:00
+158,18,counterparty,95,modified,"{""name"": ""Banco Bilbao Vizcaya Argentaria Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""BBVA"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:05.355584+00:00
+159,18,counterparty,109,modified,"{""name"": ""Scotiabank Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Scotiabank"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:05.459234+00:00
+160,18,counterparty,100,modified,"{""name"": ""Banque Heritage (Uruguay) S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Heritage"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:05.572384+00:00
+161,18,counterparty,99,modified,"{""name"": ""Banco Santander S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Santander"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:05.626287+00:00
+162,18,counterparty,97,modified,"{""name"": ""Banco Hipotecario del Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""BHU"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:05.717525+00:00
+163,18,counterparty,126,added,,"{""name"": ""Provincia CF BAPRO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:05.846617+00:00
+164,18,counterparty,98,modified,"{""name"": ""Banco Itaú Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Itaú"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:05.925425+00:00
+165,18,counterparty,111,modified,"{""name"": ""Banco BANDES Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco Bandes Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:06.009881+00:00
+166,18,counterparty,103,modified,"{""name"": ""Citibank N.A. (Sucursal Uruguay)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Citi"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:06.090831+00:00
+167,18,counterparty,116,modified,"{""name"": ""CONTPAQi® Bancos"", ""subtype"": ""accounting"", ""tax_id"": null, ""website"": null}","{""name"": ""CONTPAQi Bancos®"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:20.312333+00:00
+168,18,counterparty,13,modified,"{""name"": ""BANORTE"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banorte"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:20.402009+00:00
+169,18,counterparty,127,added,,"{""name"": ""Aspel"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:44.837469+00:00
+170,18,counterparty,128,added,,"{""name"": ""Aspel COI"", ""subtype"": ""accounting"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:44.973113+00:00
+171,18,counterparty,129,added,,"{""name"": ""Aspel NOI"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:45.114514+00:00
+172,18,counterparty,130,added,,"{""name"": ""Aspel BANCO"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:45.241164+00:00
+173,18,counterparty,131,added,,"{""name"": ""Aspel CAJA"", ""subtype"": ""pos"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:45.380061+00:00
+174,18,counterparty,132,added,,"{""name"": ""Aspel PROD"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:45.537667+00:00
+175,18,counterparty,133,added,,"{""name"": ""Aspel FACTURE"", ""subtype"": ""invoicing"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:45.685787+00:00
+176,18,counterparty,134,added,,"{""name"": ""Aspel ADM"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:45.813632+00:00
+177,18,counterparty,135,added,,"{""name"": ""Aspel SIIGO Nube"", ""subtype"": ""accounting"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:45.949428+00:00
+178,18,counterparty,136,added,,"{""name"": ""Siigo Fiscal"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:46.097547+00:00
+179,18,counterparty,137,added,,"{""name"": ""BBVA México (Bancomer)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-19T19:25:46.251665+00:00
+180,19,counterparty,127,modified,"{""merged_id"": 127, ""name"": ""Aspel""}","{""canonical_id"": 120, ""name"": ""Aspel SAE"", ""reason"": ""unificación por clave (MX, aspel-siigo-nube)""}",2026-11-19T19:46:07.270328+00:00
+181,19,counterparty,134,modified,"{""merged_id"": 134, ""name"": ""Aspel ADM""}","{""canonical_id"": 120, ""name"": ""Aspel SAE"", ""reason"": ""unificación por clave (MX, aspel-siigo-nube)""}",2026-11-19T19:46:07.270328+00:00
+182,19,counterparty,130,modified,"{""merged_id"": 130, ""name"": ""Aspel BANCO""}","{""canonical_id"": 120, ""name"": ""Aspel SAE"", ""reason"": ""unificación por clave (MX, aspel-siigo-nube)""}",2026-11-19T19:46:07.270328+00:00
+183,19,counterparty,131,modified,"{""merged_id"": 131, ""name"": ""Aspel CAJA""}","{""canonical_id"": 120, ""name"": ""Aspel SAE"", ""reason"": ""unificación por clave (MX, aspel-siigo-nube)""}",2026-11-19T19:46:07.270328+00:00
+184,19,counterparty,128,modified,"{""merged_id"": 128, ""name"": ""Aspel COI""}","{""canonical_id"": 120, ""name"": ""Aspel SAE"", ""reason"": ""unificación por clave (MX, aspel-siigo-nube)""}",2026-11-19T19:46:07.270328+00:00
+185,19,counterparty,133,modified,"{""merged_id"": 133, ""name"": ""Aspel FACTURE""}","{""canonical_id"": 120, ""name"": ""Aspel SAE"", ""reason"": ""unificación por clave (MX, aspel-siigo-nube)""}",2026-11-19T19:46:07.270328+00:00
+186,19,counterparty,129,modified,"{""merged_id"": 129, ""name"": ""Aspel NOI""}","{""canonical_id"": 120, ""name"": ""Aspel SAE"", ""reason"": ""unificación por clave (MX, aspel-siigo-nube)""}",2026-11-19T19:46:07.270328+00:00
+187,19,counterparty,132,modified,"{""merged_id"": 132, ""name"": ""Aspel PROD""}","{""canonical_id"": 120, ""name"": ""Aspel SAE"", ""reason"": ""unificación por clave (MX, aspel-siigo-nube)""}",2026-11-19T19:46:07.270328+00:00
+188,19,counterparty,135,modified,"{""merged_id"": 135, ""name"": ""Aspel SIIGO Nube""}","{""canonical_id"": 120, ""name"": ""Aspel SAE"", ""reason"": ""unificación por clave (MX, aspel-siigo-nube)""}",2026-11-19T19:46:07.270328+00:00
+189,19,counterparty,137,modified,"{""merged_id"": 137, ""name"": ""BBVA México (Bancomer)""}","{""canonical_id"": 18, ""name"": ""BBVA MEXICO"", ""reason"": ""unificación por clave (MX, bbva-bancomer)""}",2026-11-19T19:46:07.270328+00:00
+190,19,counterparty,125,modified,"{""merged_id"": 125, ""name"": ""Banco de la República Oriental del Uruguay (BROU)""}","{""canonical_id"": 102, ""name"": ""Banco de la República Oriental del Uruguay"", ""reason"": ""unificación por clave (UY, de-la-republica-oriental-del-brou)""}",2026-11-19T19:46:07.270328+00:00
+191,20,counterparty,105,modified,"{""name"": ""Mi Dinero"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}","{""name"": ""Mi Dinero"", ""nota"": ""reclasificación manual"", ""subtype"": ""card_processor"", ""tax_id"": null, ""website"": null}",2026-11-19T20:12:20.607847+00:00
+192,21,counterparty,106,modified,"{""name"": ""Oca Blue"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}","{""name"": ""Oca Blue"", ""nota"": ""reclasificación manual"", ""subtype"": ""card_processor"", ""tax_id"": null, ""website"": null}",2026-11-19T20:12:21.910528+00:00
+193,22,counterparty,107,modified,"{""name"": ""Prex"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}","{""name"": ""Prex"", ""nota"": ""reclasificación manual"", ""subtype"": ""card_processor"", ""tax_id"": null, ""website"": null}",2026-11-19T20:12:23.700722+00:00
+194,23,counterparty,135,modified,"{""name"": ""Aspel SIIGO Nube"", ""subtype"": ""accounting"", ""tax_id"": null, ""website"": null}","{""name"": ""Aspel SAE"", ""nota"": ""reclasificación manual"", ""subtype"": ""accounting"", ""tax_id"": null, ""website"": null}",2026-11-19T20:12:25.148711+00:00
+195,24,counterparty,135,modified,"{""name"": ""Aspel SAE"", ""subtype"": ""accounting"", ""tax_id"": null, ""website"": null}","{""name"": ""Aspel SAE"", ""nota"": ""reclasificación manual"", ""subtype"": ""erp"", ""tax_id"": null, ""website"": null}",2026-11-19T20:30:11.234324+00:00
+196,25,counterparty,138,added,,"{""name"": ""ABITAB"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:52:31.946940+00:00
+197,25,counterparty,139,added,,"{""name"": ""MERCADO PAGO W"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.064140+00:00
+198,25,counterparty,140,added,,"{""name"": ""MEXPAGO"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.107283+00:00
+199,25,counterparty,141,added,,"{""name"": ""NVIO"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.150684+00:00
+200,25,counterparty,142,added,,"{""name"": ""PEIBO"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.191710+00:00
+201,25,counterparty,143,added,,"{""name"": ""PPBALANCEMX"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.241743+00:00
+202,25,counterparty,144,added,,"{""name"": ""SPIN BY OXXO"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.291782+00:00
+203,25,counterparty,145,added,,"{""name"": ""STP"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.340126+00:00
+204,25,counterparty,146,added,,"{""name"": ""ALTOR"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.389430+00:00
+205,25,counterparty,147,added,,"{""name"": ""FINAMEX"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.440073+00:00
+206,25,counterparty,148,added,,"{""name"": ""GBM"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.487283+00:00
+207,25,counterparty,149,added,,"{""name"": ""KUSPIT"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.538509+00:00
+208,25,counterparty,150,added,,"{""name"": ""MASARI"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.586830+00:00
+209,25,counterparty,151,added,,"{""name"": ""MONEXCB"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.634588+00:00
+210,25,counterparty,152,added,,"{""name"": ""TRF"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.678191+00:00
+211,25,counterparty,153,added,,"{""name"": ""VALMEX"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.723548+00:00
+212,25,counterparty,154,added,,"{""name"": ""VALUE"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.773337+00:00
+213,25,counterparty,155,added,,"{""name"": ""ASP INTEGRA OPC"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.824250+00:00
+214,25,counterparty,156,added,,"{""name"": ""CREDICAPITAL"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.870744+00:00
+215,25,counterparty,157,added,,"{""name"": ""CREDICLUB"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.924004+00:00
+216,25,counterparty,158,added,,"{""name"": ""FINCOMUN"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:19.966714+00:00
+217,25,counterparty,159,added,,"{""name"": ""FONDEADORA"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.016283+00:00
+218,25,counterparty,160,added,,"{""name"": ""KLAR"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.064517+00:00
+219,25,counterparty,161,added,,"{""name"": ""LIBERTAD"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.112107+00:00
+220,25,counterparty,162,added,,"{""name"": ""UNAGRA"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.162899+00:00
+221,25,counterparty,83,modified,"{""name"": ""FINCO PAY, S.A. de C.V."", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}","{""name"": ""FINCO PAY"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.196616+00:00
+222,25,counterparty,84,modified,"{""name"": ""FINTOC, S.A. de C.V."", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}","{""name"": ""FINTOC"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.232079+00:00
+223,25,counterparty,163,added,,"{""name"": ""TESORED"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.281756+00:00
+224,25,counterparty,164,added,,"{""name"": ""TRANSFER DIRECT"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.328272+00:00
+225,25,counterparty,165,added,,"{""name"": ""CAJA POP MEXICA"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.370906+00:00
+226,25,counterparty,166,added,,"{""name"": ""CAJA TELEFONIST"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.412214+00:00
+227,25,counterparty,167,added,,"{""name"": ""COOPDESARROLLO"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.455836+00:00
+228,25,counterparty,168,added,,"{""name"": ""CRISTOBAL COLON"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.496988+00:00
+229,25,counterparty,169,added,,"{""name"": ""TRANSFER"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.537976+00:00
+230,25,counterparty,170,added,,"{""name"": ""PROFUTURO"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.581354+00:00
+231,25,counterparty,171,added,,"{""name"": ""FONDO (FIRA)"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.628707+00:00
+232,25,counterparty,172,added,,"{""name"": ""INDEVAL"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:20.677644+00:00
+233,25,counterparty,44,modified,"{""name"": ""UALA"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""UALÁ"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:36.580425+00:00
+234,25,counterparty,53,modified,"{""name"": ""ALBO"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}","{""name"": ""ALBO"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:36.707025+00:00
+235,25,counterparty,47,modified,"{""name"": ""BABIEN"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""BABIEN"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:36.853527+00:00
+236,25,counterparty,137,modified,"{""name"": ""BBVA MEXICO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""BBVA MÉXICO"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:37.140962+00:00
+237,25,counterparty,173,added,,"{""name"": ""INTERCAM"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:37.415358+00:00
+238,25,counterparty,45,modified,"{""name"": ""VE POR MAS"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""VE POR MÁS"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:37.683216+00:00
+239,25,counterparty,145,modified,"{""name"": ""STP"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}","{""name"": ""STP"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:53:37.786759+00:00
+240,25,counterparty,95,modified,"{""name"": ""Banco Bilbao Vizcaya Argentaria Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco Bilbao Vizcaya Argentaria"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:44.664124+00:00
+241,25,counterparty,96,modified,"{""name"": ""Banco de la Nación Argentina (Sucursal Uruguay)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco de la Nación Argentina"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:44.764818+00:00
+242,25,counterparty,98,modified,"{""name"": ""Banco Itaú Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Itaú"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:44.892162+00:00
+243,25,counterparty,99,modified,"{""name"": ""Banco Santander S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco Santander"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:44.971329+00:00
+244,25,counterparty,100,modified,"{""name"": ""Banque Heritage (Uruguay) S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banque Heritage"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:45.062815+00:00
+245,25,counterparty,101,modified,"{""name"": ""Bapro"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}","{""name"": ""Bapro"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:45.158531+00:00
+246,25,counterparty,125,modified,"{""name"": ""Banco de la República Oriental del Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco de la República Oriental del Uruguay (BROU)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:45.252118+00:00
+247,25,counterparty,103,modified,"{""name"": ""Citibank N.A. (Sucursal Uruguay)"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Citibank N.A. Sucursal"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:45.571499+00:00
+248,25,counterparty,105,modified,"{""name"": ""Mi Dinero"", ""subtype"": ""card_processor"", ""tax_id"": null, ""website"": null}","{""name"": ""Mi Dinero"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:45.748070+00:00
+249,25,counterparty,106,modified,"{""name"": ""Oca Blue"", ""subtype"": ""card_processor"", ""tax_id"": null, ""website"": null}","{""name"": ""OCA Blue"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:45.821151+00:00
+250,25,counterparty,107,modified,"{""name"": ""Prex"", ""subtype"": ""card_processor"", ""tax_id"": null, ""website"": null}","{""name"": ""Prex"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:45.891969+00:00
+251,25,counterparty,109,modified,"{""name"": ""Scotiabank Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Scotiabank"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:46.016959+00:00
+252,25,counterparty,98,modified,"{""name"": ""Banco Itaú Uruguay S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""Banco ITAU"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:46.090348+00:00
+253,25,counterparty,125,modified,"{""name"": ""Banco de la República Oriental del Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""BROU - Banco de la República Oriental del Uruguay"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:46.222880+00:00
+254,25,counterparty,104,modified,"{""name"": ""HSBC Bank (Uruguay) S.A."", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}","{""name"": ""HSBC Bank"", ""subtype"": ""bank"", ""tax_id"": null, ""website"": null}",2026-11-20T17:54:46.279139+00:00
+255,26,counterparty,105,modified,"{""name"": ""Mi Dinero"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}","{""name"": ""Mi Dinero"", ""nota"": ""reclasificación manual"", ""subtype"": ""card_processor"", ""tax_id"": null, ""website"": null}",2026-11-20T18:24:57.739800+00:00
+256,27,counterparty,106,modified,"{""name"": ""OCA Blue"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}","{""name"": ""OCA Blue"", ""nota"": ""reclasificación manual"", ""subtype"": ""card_processor"", ""tax_id"": null, ""website"": null}",2026-11-20T18:25:06.740904+00:00
+257,28,counterparty,107,modified,"{""name"": ""Prex"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}","{""name"": ""Prex"", ""nota"": ""reclasificación manual"", ""subtype"": ""card_processor"", ""tax_id"": null, ""website"": null}",2026-11-20T18:25:17.143727+00:00
+258,29,counterparty,151,modified,"{""merged_id"": 151, ""name"": ""MONEXCB""}","{""canonical_id"": 71, ""name"": ""Monex Casa de Bolsa, S.A. de C.V."", ""reason"": ""unificación por clave (MX, monex-casa-de-bolsa)""}",2026-11-20T18:37:24.312637+00:00
+259,29,counterparty,65,modified,"{""merged_id"": 65, ""name"": ""Sistema de Transferencias y Pagos STP, S.A. de C.V.""}","{""canonical_id"": 145, ""name"": ""STP"", ""reason"": ""unificación por clave (MX, sistema-de-transferencias-y-pagos-stp)""}",2026-11-20T18:37:24.312637+00:00
+260,29,counterparty,164,modified,"{""merged_id"": 164, ""name"": ""TRANSFER DIRECT""}","{""canonical_id"": 86, ""name"": ""Transfer Directo México, S.A. de C.V."", ""reason"": ""unificación por clave (MX, transfer-directo)""}",2026-11-20T18:37:24.312637+00:00
+261,29,counterparty,152,modified,"{""merged_id"": 152, ""name"": ""TRF""}","{""canonical_id"": 72, ""name"": ""TRF Casa de Bolsa, S.A. de C.V."", ""reason"": ""unificación por clave (MX, trf-casa-de-bolsa)""}",2026-11-20T18:37:24.312637+00:00
+262,30,counterparty,71,modified,"{""name"": ""MONEXCB"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}","{""name"": ""Monex Casa de Bolsa, S.A. de C.V."", ""nota"": ""reclasificación manual"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T18:42:00.441633+00:00
+263,31,counterparty,72,modified,"{""name"": ""TRF"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}","{""name"": ""TRF Casa de Bolsa, S.A. de C.V."", ""nota"": ""reclasificación manual"", ""subtype"": ""other"", ""tax_id"": null, ""website"": null}",2026-11-20T18:42:11.277785+00:00
+264,32,counterparty,86,modified,"{""name"": ""TRANSFER DIRECT"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}","{""name"": ""Transfer Directo México, S.A. de C.V."", ""nota"": ""reclasificación manual"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T18:42:29.694834+00:00
+265,33,counterparty,145,modified,"{""name"": ""STP"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}","{""name"": ""Sistema de Transferencias y Pagos STP, S.A. de C.V."", ""nota"": ""reclasificación manual"", ""subtype"": ""wallet"", ""tax_id"": null, ""website"": null}",2026-11-20T18:42:40.251643+00:00
+266,34,counterparty,84,modified,"{""name"": ""FINTOC"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}","{""name"": ""FINTOC, S.A. de C.V."", ""nota"": ""reclasificación manual"", ""subtype"": ""fintech"", ""tax_id"": null, ""website"": null}",2026-11-20T19:35:37.364445+00:00

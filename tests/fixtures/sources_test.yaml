@@ -1,0 +1,11 @@
+sources:
+  - id: test-uy-v1
+    country: UY
+    kind: evidence
+    url: https://fixture.local/uy-bank
+    notes: v1
+  - id: test-uy-v2
+    country: UY
+    kind: evidence
+    url: https://fixture.local/uy-bank-v2
+    notes: v2

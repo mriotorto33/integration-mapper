@@ -1,0 +1,8 @@
+contraparte,tipo,estado,proposito,evidencia_url,fecha_verificacion
+BBVA MEXICO,sftp,active,,https://www.bbva.mx/empresas/banca-electronica-y-canales/host-to-host.html,2026-11-18T18:32:51.225056+00:00
+"FINTOC, S.A. de C.V.",api,active,extractos,https://docs.fintoc.com/api/movements-api/movements/movements-list.md,2026-11-19T17:41:44.371487+00:00
+Banco Itaú Uruguay S.A.,sftp,active,pagos,https://www.itaulinkempresa.com.uy/ilestatic/manual/Formato_Upload_IEmpresa.pdf,2026-11-19T19:35:20.005151+00:00
+Citibank N.A. (Sucursal Uruguay),sftp,active,,https://www.citibank.com/icg/sa/latam/uruguay/cash-management/assets/docs/pagos.pdf,2026-11-18T18:33:00.522528+00:00
+Aspel SAE,db,active,desconocido,https://assets-latam-mx-wp-pd-cmhfg3g8dja4gaad.a03.azurefd.net/wordpress/2025/04/ficha-tecnica-prod.pdf,2026-11-19T14:39:33.146140+00:00
+Alegra,api,active,desconocido,https://developer.alegra.com/reference/autenticaci%C3%B3n,2026-11-19T14:40:02.154987+00:00
+Banco Central del Uruguay (BCU),email,active,desconocido,https://www.gub.uy/tramites/solicitud-informacion-contable-instituciones,2026-11-19T14:51:11.233410+00:00

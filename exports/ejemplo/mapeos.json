@@ -1,0 +1,255 @@
+[
+  {
+    "campos": [
+      {
+        "target_field": "cuenta",
+        "source_field": "11:cuenta",
+        "transform": "text;decimals=0"
+      },
+      {
+        "target_field": "moneda",
+        "source_field": "11:moneda",
+        "transform": "text;decimals=0"
+      },
+      {
+        "target_field": "fecha",
+        "source_field": "22:fecha",
+        "transform": "date;decimals=0;date=%Y%m%d"
+      },
+      {
+        "target_field": "importe",
+        "source_field": "22:importe",
+        "transform": "amount;decimals=2"
+      },
+      {
+        "target_field": "tipo_transaccion",
+        "source_field": "22:signo",
+        "transform": "sign;decimals=0"
+      },
+      {
+        "target_field": "id_externo",
+        "source_field": "22:id_mov",
+        "transform": "text;decimals=0"
+      },
+      {
+        "target_field": "concepto",
+        "source_field": "22:concepto",
+        "transform": "text;decimals=0"
+      },
+      {
+        "target_field": "concepto",
+        "source_field": "88:texto",
+        "transform": "text;decimals=0"
+      },
+      {
+        "target_field": "metadata.count",
+        "source_field": "33:total_movs",
+        "transform": "text;decimals=0"
+      },
+      {
+        "target_field": "metadata.total",
+        "source_field": "33:total_importe",
+        "transform": "amount;decimals=2"
+      }
+    ],
+    "canal": "sftp",
+    "canonical_id": 18,
+    "channel_version_id": 1,
+    "constantes": [],
+    "contraparte": "BBVA MEXICO",
+    "fuente": null,
+    "ilustrativo": true,
+    "mapeo_disponible": true,
+    "procedencia": {
+      "source_url": "https://www.bbva.mx/empresas/banca-electronica-y-canales/host-to-host.html",
+      "verified_at": "2026-11-18T18:32:51.225056+00:00"
+    }
+  },
+  {
+    "campos": [
+      {
+        "target_field": "cuenta",
+        "source_field": "line:cuenta_debitar",
+        "transform": "text;decimals=0"
+      },
+      {
+        "target_field": "metadata.aplicativo",
+        "source_field": "line:aplicativo",
+        "transform": "text;decimals=0"
+      },
+      {
+        "target_field": "metadata.tipo_pago",
+        "source_field": "line:tipo_pago",
+        "transform": "text;decimals=0"
+      },
+      {
+        "target_field": "referencia",
+        "source_field": "line:referencia",
+        "transform": "text;decimals=0"
+      },
+      {
+        "target_field": "metadata.cuenta_acreditar",
+        "source_field": "line:cuenta_acreditar",
+        "transform": "text;decimals=0"
+      },
+      {
+        "target_field": "moneda",
+        "source_field": "line:moneda_codigo",
+        "transform": "currency;decimals=0"
+      },
+      {
+        "target_field": "debe",
+        "source_field": "line:monto",
+        "transform": "amount;decimals=2"
+      },
+      {
+        "target_field": "fecha",
+        "source_field": "line:fecha",
+        "transform": "date_ddmmmaa_en;decimals=0"
+      },
+      {
+        "target_field": "metadata.oficina",
+        "source_field": "line:oficina",
+        "transform": "text;decimals=0"
+      }
+    ],
+    "canal": "sftp",
+    "canonical_id": 98,
+    "channel_version_id": 8,
+    "constantes": [
+      {
+        "target": "concepto",
+        "nota": "supuesto",
+        "valor": "Pago de sueldos"
+      },
+      {
+        "target": "tipo_transaccion",
+        "nota": null,
+        "valor": "pago_sueldos"
+      }
+    ],
+    "contraparte": "Banco Itaú Uruguay S.A.",
+    "fuente": {
+      "citas": [
+        "Aplicativo 8888 Pago Sueldos",
+        "Tipo de Pago 2 Acreditación en Cuenta",
+        "Código Moneda URGP Pesos Uruguayos US.D Dólares",
+        "Compuesto por 15 dígitos, de los cuales los últimos dos corresponden a los decimales",
+        "El formato es DDMMMAA siendo el valor de mes, en caracteres en mayúsculas y en inglés."
+      ],
+      "fecha_consulta": "2026-11-19",
+      "fuente_id": "uy-itau-formato-upload",
+      "nota": "Citas agregadas manualmente tras verificar el PDF, páginas 2 y 3, consultado 2026-11-20",
+      "url": "https://www.itaulinkempresa.com.uy/ilestatic/manual/Formato_Upload_IEmpresa.pdf"
+    },
+    "ilustrativo": false,
+    "mapeo_disponible": true,
+    "procedencia": {
+      "source_url": "https://www.itaulinkempresa.com.uy/ilestatic/manual/Formato_Upload_IEmpresa.pdf",
+      "verified_at": "2026-11-19T19:35:20.005151+00:00"
+    }
+  },
+  {
+    "campos": [
+      {
+        "target_field": "fecha",
+        "source_field": "FECHA",
+        "transform": "strip"
+      },
+      {
+        "target_field": "concepto",
+        "source_field": "NOMBRE",
+        "transform": "strip"
+      },
+      {
+        "target_field": "importe",
+        "source_field": "TOT",
+        "transform": "strip,decimal_coma"
+      },
+      {
+        "target_field": "referencia",
+        "source_field": "CVE_DOC",
+        "transform": "strip"
+      },
+      {
+        "target_field": "id_externo",
+        "source_field": "CVE_DOC",
+        "transform": "strip"
+      },
+      {
+        "target_field": "metadata.rfc_cliente",
+        "source_field": "RFC",
+        "transform": "strip"
+      }
+    ],
+    "canal": "db",
+    "canonical_id": 120,
+    "channel_version_id": 3,
+    "constantes": [
+      {
+        "target": "moneda",
+        "nota": "supuesto",
+        "valor": "MXN"
+      }
+    ],
+    "contraparte": "Aspel SAE",
+    "fuente": null,
+    "ilustrativo": true,
+    "mapeo_disponible": true,
+    "procedencia": {
+      "source_url": "https://assets-latam-mx-wp-pd-cmhfg3g8dja4gaad.a03.azurefd.net/wordpress/2025/04/ficha-tecnica-prod.pdf",
+      "verified_at": "2026-11-19T14:39:33.146140+00:00"
+    }
+  },
+  {
+    "campos": [
+      {
+        "target_field": "fecha",
+        "source_field": "Fecha",
+        "transform": "strip"
+      },
+      {
+        "target_field": "concepto",
+        "source_field": "Concepto",
+        "transform": "strip"
+      },
+      {
+        "target_field": "importe",
+        "source_field": "Importe",
+        "transform": "strip,decimal_coma"
+      },
+      {
+        "target_field": "moneda",
+        "source_field": "Moneda",
+        "transform": "strip,upper"
+      },
+      {
+        "target_field": "referencia",
+        "source_field": "Referencia",
+        "transform": "strip"
+      },
+      {
+        "target_field": "tipo_transaccion",
+        "source_field": "Tipo",
+        "transform": "strip,lower"
+      },
+      {
+        "target_field": "id_externo",
+        "source_field": "IdMovimiento",
+        "transform": "strip"
+      }
+    ],
+    "canal": "email",
+    "canonical_id": 122,
+    "channel_version_id": 5,
+    "constantes": [],
+    "contraparte": "Banco Central del Uruguay (BCU)",
+    "fuente": null,
+    "ilustrativo": true,
+    "mapeo_disponible": true,
+    "procedencia": {
+      "source_url": "https://www.gub.uy/tramites/solicitud-informacion-contable-instituciones",
+      "verified_at": "2026-11-19T14:51:11.233410+00:00"
+    }
+  }
+]

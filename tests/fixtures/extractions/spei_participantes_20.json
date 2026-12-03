@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Banco Nacional de México, S.A.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "registry_category": "Instituciones de Banca Múltiple",
+    "name_quote": "Banco Nacional de México, S.A.",
+    "channels": []
+  },
+  {
+    "name": "BBVA México, S.A.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "registry_category": "Instituciones de Banca Múltiple",
+    "name_quote": "BBVA México, S.A.",
+    "channels": []
+  },
+  {
+    "name": "Banco del Bajío, S.A.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "registry_category": "Instituciones de Banca de Desarrollo",
+    "name_quote": "Banco del Bajío, S.A.",
+    "channels": []
+  },
+  {
+    "name": "Mercado Pago W, S.A.P.I. de C.V.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "wallet",
+    "registry_category": "Instituciones de fondos de pago electrónico",
+    "name_quote": "Mercado Pago W, S.A.P.I. de C.V.",
+    "channels": []
+  },
+  {
+    "name": "Conekta, S.A.P.I. de C.V.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "wallet",
+    "registry_category": "Instituciones de fondos de pago electrónico",
+    "name_quote": "Conekta, S.A.P.I. de C.V.",
+    "channels": []
+  },
+  {
+    "name": "Caja Popular Mexicana, S.C. de A.P. de R.L. de C.V.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "fintech",
+    "registry_category": "Sociedades financieras populares",
+    "name_quote": "Caja Popular Mexicana, S.C. de A.P. de R.L. de C.V.",
+    "channels": []
+  },
+  {
+    "name": "Cooperativa de Ahorro y Préstamo Caja Morelia",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "fintech",
+    "registry_category": "Cooperativas",
+    "name_quote": "Cooperativa de Ahorro y Préstamo Caja Morelia",
+    "channels": []
+  },
+  {
+    "name": "Western Union Payments México, S.A. de C.V.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "fintech",
+    "registry_category": "Transmisores de dinero",
+    "name_quote": "Western Union Payments México, S.A. de C.V.",
+    "channels": []
+  },
+  {
+    "name": "Actinver Casa de Bolsa, S.A. de C.V.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "other",
+    "registry_category": "Casas de bolsa",
+    "name_quote": "Actinver Casa de Bolsa, S.A. de C.V.",
+    "channels": []
+  },
+  {
+    "name": "Profuturo GNP, S.A. de C.V.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "other",
+    "registry_category": "AFORE",
+    "name_quote": "Profuturo GNP, S.A. de C.V.",
+    "channels": []
+  },
+  {
+    "name": "Indeval, S.A. de C.V.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "other",
+    "registry_category": "Depósito de valores",
+    "name_quote": "Indeval, S.A. de C.V.",
+    "channels": []
+  },
+  {
+    "name": "Cámara de Compensación SPEI",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "other",
+    "registry_category": "Cámara de compensación",
+    "name_quote": "Cámara de Compensación SPEI",
+    "channels": []
+  },
+  {
+    "name": "HSBC México, S.A.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "registry_category": "Instituciones de Banca Múltiple",
+    "name_quote": "HSBC México, S.A.",
+    "channels": []
+  },
+  {
+    "name": "Scotiabank Inverlat, S.A.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "registry_category": "Instituciones de Banca Múltiple",
+    "name_quote": "Scotiabank Inverlat, S.A.",
+    "channels": []
+  },
+  {
+    "name": "Banco Azteca, S.A.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "registry_category": "Instituciones de Banca Múltiple",
+    "name_quote": "Banco Azteca, S.A.",
+    "channels": []
+  },
+  {
+    "name": "PayPal Operadora, S. de R.L. de C.V.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "wallet",
+    "registry_category": "Instituciones de fondos de pago electrónico",
+    "name_quote": "PayPal Operadora, S. de R.L. de C.V.",
+    "channels": []
+  },
+  {
+    "name": "STP, S.A. de C.V.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "fintech",
+    "registry_category": "Sociedades financieras populares",
+    "name_quote": "STP, S.A. de C.V.",
+    "channels": []
+  },
+  {
+    "name": "Monex Casa de Bolsa, S.A. de C.V.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "other",
+    "registry_category": "Casas de bolsa",
+    "name_quote": "Monex Casa de Bolsa, S.A. de C.V.",
+    "channels": []
+  },
+  {
+    "name": "Fondo de Inversión Ejemplo",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "other",
+    "registry_category": "Fondo",
+    "name_quote": "Fondo de Inversión Ejemplo",
+    "channels": []
+  },
+  {
+    "name": "Banco Invex, S.A.",
+    "country": "mx",
+    "kind": "financial",
+    "subtype": "bank",
+    "registry_category": "Instituciones de Banca Múltiple",
+    "name_quote": "Banco Invex, S.A.",
+    "channels": []
+  }
+]

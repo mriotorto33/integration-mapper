@@ -1,0 +1,6 @@
+sources:
+  - id: test-uy-single
+    country: UY
+    kind: evidence
+    url: https://fixture.local/uy-bank
+    notes: Fuente única de prueba

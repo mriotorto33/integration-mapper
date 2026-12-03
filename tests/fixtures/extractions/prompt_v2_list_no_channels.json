@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Banco República",
+    "country": "uy",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco República",
+    "channels": []
+  },
+  {
+    "name": "Itaú Uruguay",
+    "country": "uy",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Itaú Uruguay",
+    "channels": []
+  },
+  {
+    "name": "Santander",
+    "country": "uy",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Santander",
+    "channels": []
+  }
+]

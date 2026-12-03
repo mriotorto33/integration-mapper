@@ -1,0 +1,16 @@
+prometeo
+Client library to connect to Prometeo Open Banking API
+
+Autenticación mediante API key en el header X-API-Key según la documentación.
+
+Endpoints documentados en el cliente:
+GET /accounts — lista de cuentas del cliente
+GET /movements — movimientos de una cuenta
+
+La paginación usa query parameters page y limit en las peticiones listadas.
+
+Rate limit: 100 requests per minute por clave de API.
+
+Los errores HTTP 4xx y 5xx devuelven cuerpo JSON con campo message.
+
+Idempotencia: no documentada en el repositorio público de PyPI.

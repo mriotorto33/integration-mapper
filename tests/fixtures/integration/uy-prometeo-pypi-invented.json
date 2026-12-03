@@ -1,0 +1,12 @@
+{
+  "authentication": {
+    "value": "OAuth2",
+    "quote": "Esta cita OAuth2 inventada no está en la página.",
+    "source_url": "https://pypi.org/project/prometeo/"
+  },
+  "endpoints": [],
+  "pagination": null,
+  "rate_limits": null,
+  "error_handling": null,
+  "idempotency": null
+}

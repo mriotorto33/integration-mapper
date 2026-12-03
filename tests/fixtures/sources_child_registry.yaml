@@ -1,0 +1,8 @@
+
+sources:
+  - id: parent-reg
+    country: UY
+    kind: registry
+    url: https://fixture.local/uy-bank
+    follow_links: true
+    notes: padre registry

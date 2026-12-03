@@ -1,0 +1,1415 @@
+[
+  {
+    "canonical_id": 1,
+    "nombre": "ACTINVER",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:55.045506+00:00"
+  },
+  {
+    "canonical_id": 2,
+    "nombre": "AFIRME",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:55.128636+00:00"
+  },
+  {
+    "canonical_id": 3,
+    "nombre": "AZTECA",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:55.200685+00:00"
+  },
+  {
+    "canonical_id": 4,
+    "nombre": "BAJIO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:55.268319+00:00"
+  },
+  {
+    "canonical_id": 5,
+    "nombre": "BANAMEX",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:55.347993+00:00"
+  },
+  {
+    "canonical_id": 6,
+    "nombre": "BANCO COVALTO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:55.441112+00:00"
+  },
+  {
+    "canonical_id": 7,
+    "nombre": "BANCO S3",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:55.551306+00:00"
+  },
+  {
+    "canonical_id": 8,
+    "nombre": "BANCOPPEL",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:55.647765+00:00"
+  },
+  {
+    "canonical_id": 9,
+    "nombre": "BANCREA",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:55.736418+00:00"
+  },
+  {
+    "canonical_id": 10,
+    "nombre": "BANK OF AMERICA",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:55.836308+00:00"
+  },
+  {
+    "canonical_id": 11,
+    "nombre": "BANK OF CHINA",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:55.942581+00:00"
+  },
+  {
+    "canonical_id": 12,
+    "nombre": "BANKAOOL",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:56.085702+00:00"
+  },
+  {
+    "canonical_id": 13,
+    "nombre": "BANORTE",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:56.195647+00:00"
+  },
+  {
+    "canonical_id": 14,
+    "nombre": "BANREGIO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:56.277804+00:00"
+  },
+  {
+    "canonical_id": 15,
+    "nombre": "BANSI",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:56.357163+00:00"
+  },
+  {
+    "canonical_id": 16,
+    "nombre": "BARCLAYS",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:56.444666+00:00"
+  },
+  {
+    "canonical_id": 17,
+    "nombre": "BBASE",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:56.545673+00:00"
+  },
+  {
+    "canonical_id": 18,
+    "nombre": "BBVA MEXICO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:56.630786+00:00"
+  },
+  {
+    "canonical_id": 19,
+    "nombre": "BMONEX",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:56.726201+00:00"
+  },
+  {
+    "canonical_id": 20,
+    "nombre": "CITI MEXICO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:56.811567+00:00"
+  },
+  {
+    "canonical_id": 21,
+    "nombre": "COMPARTAMOS",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:56.881583+00:00"
+  },
+  {
+    "canonical_id": 22,
+    "nombre": "CONSUBANCO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:56.960120+00:00"
+  },
+  {
+    "canonical_id": 23,
+    "nombre": "DONDE",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:57.032164+00:00"
+  },
+  {
+    "canonical_id": 24,
+    "nombre": "HEY BANCO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:57.108876+00:00"
+  },
+  {
+    "canonical_id": 25,
+    "nombre": "HSBC",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:57.176559+00:00"
+  },
+  {
+    "canonical_id": 26,
+    "nombre": "ICBC",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:57.250502+00:00"
+  },
+  {
+    "canonical_id": 27,
+    "nombre": "INBURSA",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:57.340806+00:00"
+  },
+  {
+    "canonical_id": 28,
+    "nombre": "INMOBILIARIO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:57.428088+00:00"
+  },
+  {
+    "canonical_id": 29,
+    "nombre": "INTERCAM BANCO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:57.539113+00:00"
+  },
+  {
+    "canonical_id": 30,
+    "nombre": "INVEX",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:57.617129+00:00"
+  },
+  {
+    "canonical_id": 31,
+    "nombre": "JP MORGAN",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:57.717611+00:00"
+  },
+  {
+    "canonical_id": 32,
+    "nombre": "KAPITAL",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:57.821114+00:00"
+  },
+  {
+    "canonical_id": 33,
+    "nombre": "MIFEL",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:57.915986+00:00"
+  },
+  {
+    "canonical_id": 34,
+    "nombre": "MIZUHO BANK",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:58.012459+00:00"
+  },
+  {
+    "canonical_id": 35,
+    "nombre": "MUFG",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:58.100487+00:00"
+  },
+  {
+    "canonical_id": 36,
+    "nombre": "MULTIVA BANCO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:58.215838+00:00"
+  },
+  {
+    "canonical_id": 37,
+    "nombre": "NUBANK",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:58.304140+00:00"
+  },
+  {
+    "canonical_id": 38,
+    "nombre": "PAGATODO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:58.397843+00:00"
+  },
+  {
+    "canonical_id": 39,
+    "nombre": "REVOLUT BANK",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:58.498362+00:00"
+  },
+  {
+    "canonical_id": 40,
+    "nombre": "SABADELL",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:58.583340+00:00"
+  },
+  {
+    "canonical_id": 41,
+    "nombre": "SANTANDER",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:58.974311+00:00"
+  },
+  {
+    "canonical_id": 42,
+    "nombre": "SCOTIABANK",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:59.162656+00:00"
+  },
+  {
+    "canonical_id": 43,
+    "nombre": "SHINHAN",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:12:59.866346+00:00"
+  },
+  {
+    "canonical_id": 44,
+    "nombre": "UALA",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:00.639998+00:00"
+  },
+  {
+    "canonical_id": 45,
+    "nombre": "VE POR MAS",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:00.756980+00:00"
+  },
+  {
+    "canonical_id": 46,
+    "nombre": "VOLKSWAGEN",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:00.817428+00:00"
+  },
+  {
+    "canonical_id": 47,
+    "nombre": "BABIEN",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:00.873033+00:00"
+  },
+  {
+    "canonical_id": 48,
+    "nombre": "BANCOMEXT",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:00.961242+00:00"
+  },
+  {
+    "canonical_id": 49,
+    "nombre": "BANJERCITO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.013074+00:00"
+  },
+  {
+    "canonical_id": 50,
+    "nombre": "BANOBRAS",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.077421+00:00"
+  },
+  {
+    "canonical_id": 51,
+    "nombre": "HIPOTECARIA FED",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.127685+00:00"
+  },
+  {
+    "canonical_id": 52,
+    "nombre": "NAFIN",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.181470+00:00"
+  },
+  {
+    "canonical_id": 53,
+    "nombre": "ALBO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.237608+00:00"
+  },
+  {
+    "canonical_id": 54,
+    "nombre": "ARCUS FI",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.313794+00:00"
+  },
+  {
+    "canonical_id": 55,
+    "nombre": "CASHI CUENTA",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.439794+00:00"
+  },
+  {
+    "canonical_id": 56,
+    "nombre": "CLIP",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.553079+00:00"
+  },
+  {
+    "canonical_id": 57,
+    "nombre": "CUENCA",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.638073+00:00"
+  },
+  {
+    "canonical_id": 58,
+    "nombre": "DEP Y PAG DIG",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.690102+00:00"
+  },
+  {
+    "canonical_id": 59,
+    "nombre": "MercadoLibre, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.746549+00:00"
+  },
+  {
+    "canonical_id": 60,
+    "nombre": "MexPago Transacciones, S.A.P.I. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.800590+00:00"
+  },
+  {
+    "canonical_id": 61,
+    "nombre": "NVIO Pagos México, S.A.P.I. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.845962+00:00"
+  },
+  {
+    "canonical_id": 62,
+    "nombre": "Peibo Fintech, S.A.P.I. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.890877+00:00"
+  },
+  {
+    "canonical_id": 63,
+    "nombre": "PayPal Payments México, S.A.P.I. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.939560+00:00"
+  },
+  {
+    "canonical_id": 64,
+    "nombre": "Compropago, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:01.986213+00:00"
+  },
+  {
+    "canonical_id": 66,
+    "nombre": "Altor Casa de Bolsa, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.097265+00:00"
+  },
+  {
+    "canonical_id": 67,
+    "nombre": "Casa de Bolsa Finamex, S.A.B. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.149815+00:00"
+  },
+  {
+    "canonical_id": 68,
+    "nombre": "Grupo Bursátil Mexicano, S.A. de C.V., Casa de Bolsa",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.205285+00:00"
+  },
+  {
+    "canonical_id": 69,
+    "nombre": "Kuspit Casa de Bolsa, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.252884+00:00"
+  },
+  {
+    "canonical_id": 70,
+    "nombre": "Masari Casa de Bolsa, S.A.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.298553+00:00"
+  },
+  {
+    "canonical_id": 71,
+    "nombre": "Monex Casa de Bolsa, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T18:42:00.435309+00:00"
+  },
+  {
+    "canonical_id": 72,
+    "nombre": "TRF Casa de Bolsa, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T18:42:11.270297+00:00"
+  },
+  {
+    "canonical_id": 73,
+    "nombre": "Valores Mexicanos Casa de Bolsa, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.483184+00:00"
+  },
+  {
+    "canonical_id": 74,
+    "nombre": "Value, S.A. de C.V., Casa de Bolsa, Value Grupo Financiero",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.539242+00:00"
+  },
+  {
+    "canonical_id": 75,
+    "nombre": "Opciones Empresariales del Noreste, S.A. de C.V., Sociedad Financiera Popular",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.599626+00:00"
+  },
+  {
+    "canonical_id": 76,
+    "nombre": "Solución Asea, S.A. de C.V., Sociedad Financiera Popular",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.654756+00:00"
+  },
+  {
+    "canonical_id": 77,
+    "nombre": "Crediclub, S.A. de C.V., Sociedad Financiera Popular",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.756701+00:00"
+  },
+  {
+    "canonical_id": 78,
+    "nombre": "Fincomún Servicios Financieros, S.A. de C.V., Sociedad Financiera Popular",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.824709+00:00"
+  },
+  {
+    "canonical_id": 79,
+    "nombre": "Fondea Technologies, S.A. de C.V., Sociedad Financiera Popular",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.884815+00:00"
+  },
+  {
+    "canonical_id": 80,
+    "nombre": "KLAR TECHNOLOGIES, S.A. DE C.V., Sociedad Financiera Popular",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.933763+00:00"
+  },
+  {
+    "canonical_id": 81,
+    "nombre": "Libertad Servicios Financieros, S.A. de C.V., Sociedad Financiera Popular",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:02.991264+00:00"
+  },
+  {
+    "canonical_id": 82,
+    "nombre": "Unagra, S.A. de C.V., Sociedad Financiera Popular",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:03.043171+00:00"
+  },
+  {
+    "canonical_id": 83,
+    "nombre": "FINCO PAY",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.180385+00:00"
+  },
+  {
+    "canonical_id": 84,
+    "nombre": "FINTOC, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T19:35:37.351415+00:00"
+  },
+  {
+    "canonical_id": 85,
+    "nombre": "Cobre Technology, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:03.204344+00:00"
+  },
+  {
+    "canonical_id": 86,
+    "nombre": "Transfer Directo México, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T18:42:29.688436+00:00"
+  },
+  {
+    "canonical_id": 87,
+    "nombre": "Caja Popular Mexicana, S.C. de A.P. de R.L. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:03.354039+00:00"
+  },
+  {
+    "canonical_id": 88,
+    "nombre": "Caja de Ahorro de los Telefonistas, S.C. de A.P. de R.L. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:03.412249+00:00"
+  },
+  {
+    "canonical_id": 89,
+    "nombre": "Coopdesarrollo, S.C. de A.P. de R.L. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:03.479809+00:00"
+  },
+  {
+    "canonical_id": 90,
+    "nombre": "Caja Popular Cristóbal Colón, S.C. de R.L. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:03.533261+00:00"
+  },
+  {
+    "canonical_id": 91,
+    "nombre": "Operadora de Pagos Móviles México, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:03.582351+00:00"
+  },
+  {
+    "canonical_id": 92,
+    "nombre": "Profuturo Afore, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:03.636154+00:00"
+  },
+  {
+    "canonical_id": 93,
+    "nombre": "Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:03.693123+00:00"
+  },
+  {
+    "canonical_id": 94,
+    "nombre": "Indeval, S.A. de C.V. Institución para el Depósito de Valores",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:03.755499+00:00"
+  },
+  {
+    "canonical_id": 95,
+    "nombre": "Banco Bilbao Vizcaya Argentaria Uruguay S.A.",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:14:15.009205+00:00"
+  },
+  {
+    "canonical_id": 96,
+    "nombre": "Banco de la Nación Argentina (Sucursal Uruguay)",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:14:15.189512+00:00"
+  },
+  {
+    "canonical_id": 97,
+    "nombre": "Banco Hipotecario del Uruguay",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:14:14.890542+00:00"
+  },
+  {
+    "canonical_id": 98,
+    "nombre": "Banco Itaú Uruguay S.A.",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:14:15.241099+00:00"
+  },
+  {
+    "canonical_id": 99,
+    "nombre": "Banco Santander S.A.",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:14:15.321220+00:00"
+  },
+  {
+    "canonical_id": 100,
+    "nombre": "Banque Heritage (Uruguay) S.A.",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:14:15.428301+00:00"
+  },
+  {
+    "canonical_id": 101,
+    "nombre": "Bapro",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:54:45.115154+00:00"
+  },
+  {
+    "canonical_id": 102,
+    "nombre": "Banco de la República Oriental del Uruguay",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:14:14.835983+00:00"
+  },
+  {
+    "canonical_id": 103,
+    "nombre": "Citibank N.A. (Sucursal Uruguay)",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:14:15.549033+00:00"
+  },
+  {
+    "canonical_id": 104,
+    "nombre": "HSBC Bank",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:54:46.263993+00:00"
+  },
+  {
+    "canonical_id": 105,
+    "nombre": "Mi Dinero",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "card_processor",
+    "tax_id": null,
+    "valid_at": "2026-11-20T18:24:57.726251+00:00"
+  },
+  {
+    "canonical_id": 106,
+    "nombre": "OCA Blue",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "card_processor",
+    "tax_id": null,
+    "valid_at": "2026-11-20T18:25:06.731281+00:00"
+  },
+  {
+    "canonical_id": 107,
+    "nombre": "Prex",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "card_processor",
+    "tax_id": null,
+    "valid_at": "2026-11-20T18:25:17.127568+00:00"
+  },
+  {
+    "canonical_id": 108,
+    "nombre": "Redpagos",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:23.597491+00:00"
+  },
+  {
+    "canonical_id": 109,
+    "nombre": "Scotiabank Uruguay S.A.",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:14:15.601524+00:00"
+  },
+  {
+    "canonical_id": 110,
+    "nombre": "HSBC",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:13:24.302223+00:00"
+  },
+  {
+    "canonical_id": 111,
+    "nombre": "Banco BANDES Uruguay S.A.",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:14:14.961242+00:00"
+  },
+  {
+    "canonical_id": 112,
+    "nombre": "Banco BTG Pactual Uruguay S.A.",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:14:15.085277+00:00"
+  },
+  {
+    "canonical_id": 114,
+    "nombre": "SAP",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "erp",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:16:37.406377+00:00"
+  },
+  {
+    "canonical_id": 115,
+    "nombre": "CONTPAQi® Contabilidad",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "accounting",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:33:10.293222+00:00"
+  },
+  {
+    "canonical_id": 116,
+    "nombre": "CONTPAQi Bancos®",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-19T19:25:20.260034+00:00"
+  },
+  {
+    "canonical_id": 117,
+    "nombre": "CONTPAQi® Nóminas",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:33:12.434412+00:00"
+  },
+  {
+    "canonical_id": 118,
+    "nombre": "CONTPAQi® Comercial Premium",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "erp",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:33:14.334428+00:00"
+  },
+  {
+    "canonical_id": 119,
+    "nombre": "CONTPAQi® XML en línea",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "invoicing",
+    "tax_id": null,
+    "valid_at": "2026-11-18T18:33:17.169616+00:00"
+  },
+  {
+    "canonical_id": 120,
+    "nombre": "Aspel SAE",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "erp",
+    "tax_id": null,
+    "valid_at": "2026-11-19T20:30:11.225314+00:00"
+  },
+  {
+    "canonical_id": 121,
+    "nombre": "Alegra",
+    "pais": "MX",
+    "sitio_web": "https://app.alegra.com",
+    "subtipo": "invoicing",
+    "tax_id": null,
+    "valid_at": "2026-11-19T14:40:02.047655+00:00"
+  },
+  {
+    "canonical_id": 122,
+    "nombre": "Banco Central del Uruguay (BCU)",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-19T14:51:11.146966+00:00"
+  },
+  {
+    "canonical_id": 123,
+    "nombre": "Créditos Directos",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-19T14:51:26.063274+00:00"
+  },
+  {
+    "canonical_id": 124,
+    "nombre": "CobrosWAP",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-19T14:51:26.171997+00:00"
+  },
+  {
+    "canonical_id": 126,
+    "nombre": "Provincia CF BAPRO",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-19T19:25:05.809304+00:00"
+  },
+  {
+    "canonical_id": 136,
+    "nombre": "Siigo Fiscal",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-19T19:25:46.039859+00:00"
+  },
+  {
+    "canonical_id": 138,
+    "nombre": "ABITAB",
+    "pais": "UY",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:52:31.895768+00:00"
+  },
+  {
+    "canonical_id": 139,
+    "nombre": "MERCADO PAGO W",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.050982+00:00"
+  },
+  {
+    "canonical_id": 140,
+    "nombre": "MEXPAGO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.095456+00:00"
+  },
+  {
+    "canonical_id": 141,
+    "nombre": "NVIO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.138658+00:00"
+  },
+  {
+    "canonical_id": 142,
+    "nombre": "PEIBO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.179514+00:00"
+  },
+  {
+    "canonical_id": 143,
+    "nombre": "PPBALANCEMX",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.225179+00:00"
+  },
+  {
+    "canonical_id": 144,
+    "nombre": "SPIN BY OXXO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.277938+00:00"
+  },
+  {
+    "canonical_id": 145,
+    "nombre": "Sistema de Transferencias y Pagos STP, S.A. de C.V.",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "wallet",
+    "tax_id": null,
+    "valid_at": "2026-11-20T18:42:40.240593+00:00"
+  },
+  {
+    "canonical_id": 146,
+    "nombre": "ALTOR",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.373640+00:00"
+  },
+  {
+    "canonical_id": 147,
+    "nombre": "FINAMEX",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.425574+00:00"
+  },
+  {
+    "canonical_id": 148,
+    "nombre": "GBM",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.473208+00:00"
+  },
+  {
+    "canonical_id": 149,
+    "nombre": "KUSPIT",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.522973+00:00"
+  },
+  {
+    "canonical_id": 150,
+    "nombre": "MASARI",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.572422+00:00"
+  },
+  {
+    "canonical_id": 153,
+    "nombre": "VALMEX",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.709852+00:00"
+  },
+  {
+    "canonical_id": 154,
+    "nombre": "VALUE",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.758381+00:00"
+  },
+  {
+    "canonical_id": 155,
+    "nombre": "ASP INTEGRA OPC",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.809974+00:00"
+  },
+  {
+    "canonical_id": 156,
+    "nombre": "CREDICAPITAL",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.858390+00:00"
+  },
+  {
+    "canonical_id": 157,
+    "nombre": "CREDICLUB",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.909913+00:00"
+  },
+  {
+    "canonical_id": 158,
+    "nombre": "FINCOMUN",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:19.954565+00:00"
+  },
+  {
+    "canonical_id": 159,
+    "nombre": "FONDEADORA",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.000960+00:00"
+  },
+  {
+    "canonical_id": 160,
+    "nombre": "KLAR",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.051043+00:00"
+  },
+  {
+    "canonical_id": 161,
+    "nombre": "LIBERTAD",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.098429+00:00"
+  },
+  {
+    "canonical_id": 162,
+    "nombre": "UNAGRA",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.148811+00:00"
+  },
+  {
+    "canonical_id": 163,
+    "nombre": "TESORED",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.268290+00:00"
+  },
+  {
+    "canonical_id": 165,
+    "nombre": "CAJA POP MEXICA",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.358624+00:00"
+  },
+  {
+    "canonical_id": 166,
+    "nombre": "CAJA TELEFONIST",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.401002+00:00"
+  },
+  {
+    "canonical_id": 167,
+    "nombre": "COOPDESARROLLO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.444007+00:00"
+  },
+  {
+    "canonical_id": 168,
+    "nombre": "CRISTOBAL COLON",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "fintech",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.485473+00:00"
+  },
+  {
+    "canonical_id": 169,
+    "nombre": "TRANSFER",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.526508+00:00"
+  },
+  {
+    "canonical_id": 170,
+    "nombre": "PROFUTURO",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.569197+00:00"
+  },
+  {
+    "canonical_id": 171,
+    "nombre": "FONDO (FIRA)",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.615020+00:00"
+  },
+  {
+    "canonical_id": 172,
+    "nombre": "INDEVAL",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "other",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:20.663969+00:00"
+  },
+  {
+    "canonical_id": 173,
+    "nombre": "INTERCAM",
+    "pais": "MX",
+    "sitio_web": null,
+    "subtipo": "bank",
+    "tax_id": null,
+    "valid_at": "2026-11-20T17:53:37.368522+00:00"
+  }
+]

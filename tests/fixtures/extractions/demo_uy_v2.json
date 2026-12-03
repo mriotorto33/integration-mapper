@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Banco Demo Uruguay",
+    "country": "uy",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Demo Uruguay publica extractos por correo electrónico",
+    "website": null,
+    "tax_id": null,
+    "channels": [
+      {
+        "type": "email",
+        "status": "active",
+        "quote": "extractos por correo electrónico a clientes"
+      },
+      {
+        "type": "api",
+        "status": "discontinued",
+        "quote": "integración vía API REST está documentada"
+      },
+      {
+        "type": "sftp",
+        "status": "active",
+        "quote": "integración vía API REST está documentada"
+      }
+    ]
+  }
+]

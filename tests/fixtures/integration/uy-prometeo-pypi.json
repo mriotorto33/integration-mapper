@@ -1,0 +1,50 @@
+{
+  "base_url": {
+    "value": "desconocido",
+    "quote": "",
+    "source_url": "https://pypi.org/project/prometeo/"
+  },
+  "authentication": {
+    "value": "API key en header X-API-Key",
+    "quote": "Autenticación mediante API key en el header X-API-Key según la documentación.",
+    "source_url": "https://pypi.org/project/prometeo/"
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/accounts",
+      "quote": "GET /accounts — lista de cuentas del cliente",
+      "source_url": "https://pypi.org/project/prometeo/",
+      "parametros": [],
+      "campos_respuesta": []
+    }
+  ],
+  "pagination": {
+    "assertions": [
+      {
+        "value": "query page y limit",
+        "quote": "La paginación usa query parameters page y limit en las peticiones listadas.",
+        "source_url": "https://pypi.org/project/prometeo/"
+      }
+    ]
+  },
+  "rate_limits": {
+    "value": "100 requests per minute",
+    "quote": "Rate limit: 100 requests per minute por clave de API.",
+    "source_url": "https://pypi.org/project/prometeo/"
+  },
+  "error_handling": {
+    "assertions": [
+      {
+        "value": "JSON con campo message",
+        "quote": "Los errores HTTP 4xx y 5xx devuelven cuerpo JSON con campo message.",
+        "source_url": "https://pypi.org/project/prometeo/"
+      }
+    ]
+  },
+  "idempotency": {
+    "value": "no documentada",
+    "quote": "Idempotencia: no documentada en el repositorio público de PyPI.",
+    "source_url": "https://pypi.org/project/prometeo/"
+  }
+}

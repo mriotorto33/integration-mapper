@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Banco Fantasma",
+    "country": "uy",
+    "kind": "financial",
+    "subtype": "bank",
+    "name_quote": "Banco Fantasma SA",
+    "channels": []
+  }
+]
