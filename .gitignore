@@ -1,0 +1,25 @@
+# Enunciado y reglas locales confidenciales
+.cursor/
+
+# Secretos
+.env
+.env.*
+!.env.example
+
+.cache/
+exports/*
+!exports/ejemplo/
+!exports/ejemplo/**
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.dist/
+pre_consolidar.dump
+*.dump
+audit.md
