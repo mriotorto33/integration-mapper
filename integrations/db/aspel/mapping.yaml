@@ -1,0 +1,54 @@
+# ILUSTRATIVO: tablas FACTF y CLIE según fuentes de terceros (no esquema oficial Aspel).
+
+format: database
+dialect: firebird
+channel: db
+counterparty: Aspel SAE
+country: MX
+cuenta: MX-ASPEL-SAE
+origen: aspel|db
+ejemplo_ilustrativo: true
+
+decimal_separator: "."
+convencion_signo: normal
+
+query_params:
+  - desde
+  - hasta
+
+query: |
+  SELECT
+    f.CVE_DOC AS CVE_DOC,
+    f.FECHA AS FECHA,
+    f.TOT AS TOT,
+    c.NOMBRE AS NOMBRE,
+    c.RFC AS RFC
+  FROM FACTF f
+  INNER JOIN CLIE c ON f.CVE_CLPV = c.CLAVE
+  WHERE f.FECHA >= :desde AND f.FECHA <= :hasta
+  ORDER BY f.CVE_DOC
+
+constantes:
+  - target: moneda
+    valor: MXN
+    nota: supuesto
+
+columnas:
+  - fuente: FECHA
+    target: fecha
+    transform: [strip]
+  - fuente: NOMBRE
+    target: concepto
+    transform: [strip]
+  - fuente: TOT
+    target: importe
+    transform: [strip, decimal_coma]
+  - fuente: CVE_DOC
+    target: referencia
+    transform: [strip]
+  - fuente: CVE_DOC
+    target: id_externo
+    transform: [strip]
+  - fuente: RFC
+    target: metadata.rfc_cliente
+    transform: [strip]

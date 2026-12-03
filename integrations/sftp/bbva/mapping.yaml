@@ -1,0 +1,89 @@
+# ILUSTRATIVO: layout sintético; BBVA México no publica este formato SFTP.
+
+format: fixed_width
+channel: sftp
+counterparty: BBVA
+country: MX
+cuenta: bbva-sftp-ilustrativo
+origen: bbva|sftp
+ejemplo_ilustrativo: true
+
+encoding: latin-1
+line_length: 80
+convencion_signo: normal
+
+record_type:
+  start: 0
+  length: 2
+
+record_types:
+  - code: "11"
+    role: header
+    fields:
+      - name: cuenta
+        start: 2
+        length: 20
+        type: text
+        target: cuenta
+      - name: moneda
+        start: 22
+        length: 3
+        type: text
+        target: moneda
+        # transform vía upper en persistencia si aplica
+
+  - code: "22"
+    role: movement
+    fields:
+      - name: fecha
+        start: 2
+        length: 8
+        type: date
+        date_format: "%Y%m%d"
+        target: fecha
+      - name: importe
+        start: 10
+        length: 15
+        type: amount
+        decimals: 2
+        target: importe
+      - name: signo
+        start: 25
+        length: 1
+        type: sign
+        sign_debe: D
+        sign_haber: H
+        target: tipo_transaccion
+      - name: id_mov
+        start: 26
+        length: 20
+        type: text
+        target: id_externo
+      - name: concepto
+        start: 46
+        length: 34
+        type: text
+        target: concepto
+
+  - code: "88"
+    role: continuation
+    fields:
+      - name: texto
+        start: 2
+        length: 78
+        type: text
+
+  - code: "33"
+    role: trailer
+    fields:
+      - name: total_movs
+        start: 2
+        length: 5
+        type: text
+        target: metadata.count
+      - name: total_importe
+        start: 7
+        length: 15
+        type: amount
+        decimals: 2
+        target: metadata.total

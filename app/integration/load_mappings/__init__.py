@@ -1,0 +1,1 @@
+"""Carga batch de integraciones/mapping.yaml."""

@@ -1,0 +1,9 @@
+Fecha;Concepto;Importe;Moneda;Referencia;Tipo;IdMovimiento
+01/06/2025;Pago servicios;1.234,56;UYU;REF-001;cargo;MOV-001
+02/06/2025;Transferencia recibida;500,00;UYU;REF-002;abono;MOV-002
+03/06/2025;Comisión mantenimiento;-45,30;UYU;REF-003;cargo;MOV-003
+04/06/2025;Depósito efectivo;2.000,00;UYU;REF-004;abono;MOV-004
+05/06/2025;Débito automático;320,15;UYU;REF-005;cargo;MOV-005
+15/06/2025;Sin moneda válida;100,00;;REF-006;cargo;MOV-006
+01/06/2025;Duplicado id;99,00;UYU;REF-001;cargo;MOV-001
+08/06/2025;Concepto vacío;;UYU;REF-007;abono;MOV-007

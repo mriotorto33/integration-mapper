@@ -1,0 +1,39 @@
+# ILUSTRATIVO: layout sintético; el BCU no publica este formato de adjunto CSV.
+
+format: delimited
+channel: email
+counterparty: BCU
+country: UY
+cuenta: bcu-correo-ilustrativo
+origen: bcu|email
+ejemplo_ilustrativo: true
+
+delimiter: ";"
+encoding: utf-8
+header: true
+decimal_separator: ","
+date_format: "%d/%m/%Y"
+convencion_signo: normal
+
+columnas:
+  - fuente: Fecha
+    target: fecha
+    transform: [strip]
+  - fuente: Concepto
+    target: concepto
+    transform: [strip]
+  - fuente: Importe
+    target: importe
+    transform: [strip, decimal_coma]
+  - fuente: Moneda
+    target: moneda
+    transform: [strip, upper]
+  - fuente: Referencia
+    target: referencia
+    transform: [strip]
+  - fuente: Tipo
+    target: tipo_transaccion
+    transform: [strip, lower]
+  - fuente: IdMovimiento
+    target: id_externo
+    transform: [strip]

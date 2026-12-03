@@ -1,0 +1,106 @@
+# Mapeo REAL: Itaú Link — Pago de Sueldos, Formato Upload, Diseño Clásico (94 pos).
+# NO es extracto bancario SFTP; archivo de pagos cargado por portal.
+#
+# fuente_id: uy-itau-formato-upload
+# url: https://www.itaulinkempresa.com.uy/ilestatic/manual/Formato_Upload_IEmpresa.pdf
+# consulta fuente (relevamiento): 2026-11-19
+#
+# Citas literales (agregadas manualmente tras verificar el PDF, páginas 2 y 3, consultado 2026-11-20):
+#   - aplicativo / tipo_pago: "Aplicativo 8888 Pago Sueldos" / "Tipo de Pago 2 Acreditación en Cuenta"
+#   - moneda: "Código Moneda URGP Pesos Uruguayos US.D Dólares"
+#   - monto: "Compuesto por 15 dígitos, de los cuales los últimos dos corresponden a los decimales"
+#   - fecha: "El formato es DDMMMAA siendo el valor de mes, en caracteres en mayúsculas y en inglés."
+
+format: fixed_width
+channel: sftp
+counterparty: Itau
+country: UY
+cuenta: itau-pago-sueldos-upload
+origen: itau_uruguay_formato_upload
+ejemplo_ilustrativo: false
+
+fuente:
+  fuente_id: uy-itau-formato-upload
+  url: https://www.itaulinkempresa.com.uy/ilestatic/manual/Formato_Upload_IEmpresa.pdf
+  fecha_consulta: "2026-11-19"
+  citas:
+    - "Aplicativo 8888 Pago Sueldos"
+    - "Tipo de Pago 2 Acreditación en Cuenta"
+    - "Código Moneda URGP Pesos Uruguayos US.D Dólares"
+    - "Compuesto por 15 dígitos, de los cuales los últimos dos corresponden a los decimales"
+    - "El formato es DDMMMAA siendo el valor de mes, en caracteres en mayúsculas y en inglés."
+  nota: "Citas agregadas manualmente tras verificar el PDF, páginas 2 y 3, consultado 2026-11-20"
+
+encoding: latin-1
+line_length: 94
+convencion_signo: normal
+
+record_type:
+  start: 0
+  length: 0
+
+constantes:
+  - target: concepto
+    valor: Pago de sueldos
+    nota: supuesto
+  - target: tipo_transaccion
+    valor: pago_sueldos
+
+record_types:
+  - code: line
+    role: movement
+    fields:
+      - name: cuenta_debitar
+        start: 0
+        length: 7
+        type: text
+        target: cuenta
+      # cita PDF (p.2-3, verificado 2026-11-20): "Aplicativo 8888 Pago Sueldos"
+      - name: aplicativo
+        start: 7
+        length: 4
+        type: text
+        target: metadata.aplicativo
+      # cita PDF (p.2-3, verificado 2026-11-20): "Tipo de Pago 2 Acreditación en Cuenta"
+      - name: tipo_pago
+        start: 11
+        length: 1
+        type: text
+        target: metadata.tipo_pago
+      - name: referencia
+        start: 19
+        length: 12
+        type: text
+        target: referencia
+      - name: cuenta_acreditar
+        start: 59
+        length: 7
+        type: text
+        target: metadata.cuenta_acreditar
+      # cita PDF (p.2-3, verificado 2026-11-20): "Código Moneda URGP Pesos Uruguayos US.D Dólares"
+      - name: moneda_codigo
+        start: 66
+        length: 4
+        type: currency
+        currency_map:
+          URGP: UYU
+          US.D: USD
+        target: moneda
+      # cita PDF (p.2-3, verificado 2026-11-20): "Compuesto por 15 dígitos, de los cuales los últimos dos corresponden a los decimales"
+      - name: monto
+        start: 70
+        length: 15
+        type: amount
+        decimals: 2
+        target: debe
+      # cita PDF (p.2-3, verificado 2026-11-20): "El formato es DDMMMAA siendo el valor de mes, en caracteres en mayúsculas y en inglés."
+      - name: fecha
+        start: 85
+        length: 7
+        type: date_ddmmmaa_en
+        target: fecha
+      - name: oficina
+        start: 92
+        length: 2
+        type: text
+        target: metadata.oficina

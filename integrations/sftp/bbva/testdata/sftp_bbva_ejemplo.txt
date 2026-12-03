@@ -1,0 +1,7 @@
+1101234567890123456789MXN                                                       
+2220250601000000000123456DMOV0000000000000001 Pago servicios                    
+88complemento de concepto del movimiento anterior                               
+2220250602000000000050000HMOV0000000000000002 Transferencia                     
+11CORTA
+99tipo desconocido de registro de ejemplo sintetico                             
+3300002000000000173456                                                          
