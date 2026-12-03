@@ -103,4 +103,4 @@ Más comandos (`make survey`, `make probe-sources`, relevamiento con LLM): ver `
 
 ## Licencia y contexto
 
-Código publicado como **portfolio personal**. No está afiliado a ningún empleador ni producto comercial. El archivo `IA.md` describe de forma explícita cómo se usó IA en el desarrollo (herramienta, límites y verificación humana).
+Código publicado como **portfolio personal**. No está afiliado a ningún empleador ni producto comercial. El archivo `IA.md` describe de forma explícita cómo se usó IA en el desarrollo (herramienta, límites y verificación humana). Licencia: [MIT](LICENSE.md).
