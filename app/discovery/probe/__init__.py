@@ -1,0 +1,1 @@
+"""CLI de diagnóstico de fuentes."""

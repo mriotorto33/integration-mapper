@@ -1,0 +1,61 @@
+# Equivalencias explícitas (no unir por similitud aproximada).
+equivalencias:
+  uy:
+    - motivo: "Sigla institucional del BCU"
+      nombres:
+        - BROU
+        - Banco de la República Oriental del Uruguay
+        - Banco de la República Oriental del Uruguay (BROU)
+    - motivo: "Sigla del Banco Hipotecario del Uruguay"
+      nombres:
+        - BHU
+        - Banco Hipotecario del Uruguay
+    - motivo: "Sigla del Banco Central del Uruguay (mapeos declarativos y documentación pública)"
+      nombres:
+        - BCU
+        - Banco Central del Uruguay (BCU)
+    - motivo: "Marca comercial BBVA en Uruguay"
+      nombres:
+        - BBVA
+        - Banco Bilbao Vizcaya Argentaria (Uruguay)
+    - motivo: "Sucursal uruguaya del Banco de la Nación Argentina"
+      nombres:
+        - Nación
+        - Banco de la Nación Argentina (Sucursal Uruguay)
+    - motivo: "El PDF de Citibank Uruguay se refiere a la entidad como Citi"
+      nombres:
+        - Citi
+        - Citibank N.A. (Sucursal Uruguay)
+  mx:
+    - motivo: "Módulos y productos del mismo proveedor Aspel (Aspel SAE, COI, NOI, etc.)"
+      nombres:
+        - Aspel SAE
+        - Aspel
+        - Aspel ADM
+        - Aspel BANCO
+        - Aspel CAJA
+        - Aspel COI
+        - Aspel FACTURE
+        - Aspel NOI
+        - Aspel PROD
+        - Aspel SIIGO Nube
+    - motivo: "Bancomer es la marca histórica de BBVA México"
+      nombres:
+        - BBVA MEXICO
+        - BBVA México (Bancomer)
+    - motivo: "Nombre corto del SPEI y razón social de Monex Casa de Bolsa"
+      nombres:
+        - Monex Casa de Bolsa, S.A. de C.V.
+        - MONEXCB
+    - motivo: "Nombre corto del SPEI y razón social de TRF Casa de Bolsa"
+      nombres:
+        - TRF Casa de Bolsa, S.A. de C.V.
+        - TRF
+    - motivo: "Nombre corto del SPEI y razón social de Transfer Directo"
+      nombres:
+        - Transfer Directo México, S.A. de C.V.
+        - TRANSFER DIRECT
+    - motivo: "Nombre corto del SPEI y razón social de STP"
+      nombres:
+        - Sistema de Transferencias y Pagos STP, S.A. de C.V.
+        - STP

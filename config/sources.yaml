@@ -1,0 +1,280 @@
+# config/sources.yaml - BORRADOR. Verificar cada URL antes de correr.
+# kind: registry = lista de entidades (descubre contrapartes)
+#       evidence = página que aporta canales, formatos o proveedores
+sources:
+  - id: uy-bcu-registro-pagos
+    country: UY
+    kind: registry
+    url: https://www.bcu.gub.uy/Sistema-de-Pagos/Paginas/Registro-de-Instituciones.aspx
+    follow_links: true
+    link_include:
+      - instituciones
+      - bancos
+      - habilitadas
+      - dinero electrónico
+      - transferencias
+      - registro
+    link_exclude:
+      - sesiones
+      - resoluciones
+      - acerca-de
+      - noticias
+      - prensa
+    notes: Emisores de dinero electrónico, proveedores de pago y cobranza, adquirentes, procesadores. Verificar robots.txt.
+  - id: uy-dgi-guia-facturacion
+    country: UY
+    kind: evidence
+    url: https://www.gub.uy/direccion-general-impositiva/guia-ingreso-facturacion-electronica
+    notes: Guía oficial. TODO encontrar la URL exacta del listado de proveedores de software de facturación habilitados.
+  - id: uy-openbanking-tracker
+    country: UY
+    kind: evidence
+    priority: 2
+    secondary: true
+    url: https://openbankingtracker.com/country/uy
+    notes: Sitio de terceros, no oficial; usar solo como pista y marcarlo como fuente secundaria.
+  - id: mx-cnbv-pes
+    country: MX
+    kind: registry
+    url: https://www.cnbv.gob.mx/Paginas/PADR%C3%93N-DE-ENTIDADES-SUPERVISADAS.aspx
+    notes: Padrón de Entidades Supervisadas. TODO confirmar el formato (tabla, buscador o descarga).
+  - id: mx-banxico-spei
+    country: MX
+    kind: registry
+    url: https://www.banxico.org.mx/servicios/spei_-informacion-banco-mex.html
+    notes: Participantes del SPEI.
+  - id: mx-banxico-spei-participantes
+    country: MX
+    kind: registry
+    priority: 1
+    follow_links: false
+    url: https://www.banxico.org.mx/servicios/d/%7BC24C7DBC-9ABF-6F41-DA38-561CEB1401B3%7D.pdf
+    expect_markers:
+      - Participantes directos en el SPEI
+    notes: Listado público de participantes directos del SPEI, PDF de 6 páginas, actualizado al 23/09/2026.
+  - id: mx-banxico-codi
+    country: MX
+    kind: evidence
+    url: https://www.banxico.org.mx/sistemas-de-pago/codi-avances-banco-mexico.html
+    notes: Instituciones que ofrecen CoDi.
+  - id: mx-banxico-cep-lotes
+    country: MX
+    kind: evidence
+    url: https://www.banxico.org.mx/cep-scl/
+    notes: Servicio de consulta por lotes con archivo TXT; evidencia de un canal basado en archivos.
+  - id: mx-sat-pac-lista
+    country: MX
+    kind: registry
+    url: https://www.sat.gob.mx/minisitio/Factura/proveedores_requisitos.htm
+    follow_links: true
+    notes: Proveedores de certificación de facturas (software de facturación).
+  - id: uy-dlocal-payouts-uruguay
+    country: UY
+    kind: evidence
+    priority: 1
+    url: https://docs.dlocal.com/docs/uruguay-payouts-v3
+    notes: API de payouts en Uruguay
+  - id: uy-dlocal-batch-csv
+    country: UY
+    kind: evidence
+    priority: 2
+    url: https://docs.dlocal.com/docs/create-payout
+    notes: Plantillas CSV de pagos por lotes
+  - id: uy-dlocal-llms
+    country: UY
+    kind: evidence
+    priority: 1
+    url: https://docs.dlocal.com/llms.txt
+    notes: Índice de documentación pensado para modelos
+  - id: uy-mp-reporte-liquidaciones
+    country: UY
+    kind: evidence
+    priority: 2
+    url: https://www.mercadopago.com.ar/developers/es/news/2024/04/12/We-have-launched-the-new-documentation-for-the-Releases-Report-API
+    notes: API de Reporte de Liquidaciones; verificar versión .com.uy o .com.mx
+  - id: mx-odoo-external-api
+    country: MX
+    kind: evidence
+    priority: 2
+    url: https://www.odoo.com/documentation/19.0/developer/reference/external_api.html
+    notes: API externa de Odoo 19
+  - id: uy-adempiere-tecnologia
+    country: UY
+    kind: evidence
+    priority: 2
+    url: https://adempiere.io/product/technology.html
+    notes: ERP de código abierto con PostgreSQL
+  - id: uy-prometeo-ayuda
+    country: UY
+    kind: evidence
+    priority: 1
+    url: https://prometeoapi.com/en/help-center
+    notes: Agregador con API de bancos de UY y MX
+  - id: uy-prometeo-llms
+    country: UY
+    kind: evidence
+    priority: 1
+    url: https://prometeoapi.com/llms.txt
+    notes: Documentación en formato para modelos
+  - id: uy-prometeo-openapi
+    country: UY
+    kind: evidence
+    priority: 2
+    secondary: true
+    url: https://apis.io/apis/prometeo/prometeo-banking-api/
+    notes: Índice de terceros con la especificación OpenAPI
+  - id: mx-fintoc-transfers
+    country: MX
+    kind: evidence
+    priority: 1
+    url: https://docs.fintoc.com/es/guides/transfers/transfers-overview.md
+    notes: API de transferencias
+  - id: mx-fintoc-movements-v1
+    country: MX
+    kind: evidence
+    priority: 1
+    follow_links: false
+    url: https://docs.fintoc.com/api/movements-api/movements/movements-list.md
+    counterparty: Fintoc
+    channel_type: api
+    notes: "Fintoc API v1: listado de movimientos de una cuenta"
+  - id: mx-fintoc-transfer-object
+    country: MX
+    kind: evidence
+    priority: 2
+    url: https://docs.fintoc.com/es/api/transfers-api/transfers/transfer-object.md
+    notes: Objeto Transfer y campos
+  - id: mx-bbva-api-market
+    country: MX
+    kind: evidence
+    priority: 2
+    url: https://www.bbva.mx/empresas/landings/bbva-api-market.html
+    notes: APIs de pagos con sandbox; no son de extractos
+  - id: mx-bbva-host-to-host
+    country: MX
+    kind: evidence
+    priority: 1
+    url: https://www.bbva.mx/empresas/banca-electronica-y-canales/host-to-host.html
+    notes: Servicios host to host
+  - id: mx-bbva-host-to-host-faq
+    country: MX
+    kind: evidence
+    priority: 1
+    url: https://www.bbva.mx/empresas/banca-electronica-y-canales/host-to-host.netcash.html
+    notes: Protocolos de conexión
+  - id: mx-bbva-swift-formatos
+    country: MX
+    kind: evidence
+    priority: 2
+    url: https://www.bbva.mx/empresas/banca-electronica-y-canales/swift.content.netcash.html
+    notes: Estados de cuenta en formatos MT y XML
+  - id: mx-banorte-cobranza
+    country: MX
+    kind: evidence
+    priority: 2
+    url: https://www.banorte.com/cms/banorte/banca-transaccional/pdf/procesos-y-servicios/Soluciones-de-Cobranza-Banorte.pdf
+    notes: Servidor a servidor y archivo de respuesta diario
+  - id: mx-banorte-layout-estado-cuenta
+    country: MX
+    kind: evidence
+    priority: 1
+    url: https://www.banorte.com/cms/empresas/tutoriales/pdf/Layout%20Estado%20de%20Cuenta%20diario.pdf
+    notes: Layout de ancho fijo para mapeo de campos
+  - id: mx-banamex-descarga-personalizada
+    country: MX
+    kind: evidence
+    priority: 2
+    url: https://www.banamex.com/resources/bancanets/premium/esp/contenedor/descarga-personalizada.htm
+    notes: Descarga de movimientos con layouts
+  - id: mx-banamex-convertidor
+    country: MX
+    kind: evidence
+    priority: 2
+    url: https://www.banamex.com/resources/bancanets/premium/esp/contenedor/convertidor-de-archivos.htm
+    notes: Conversión de archivos a Excel y texto
+  - id: mx-monex-host-to-host
+    country: MX
+    kind: evidence
+    priority: 2
+    url: https://www.monex.com.mx/portal/download/files/EsquemaCostosMonexHUB%2022.04.24.pdf
+    notes: Estados de cuenta MT940 y MT942
+  - id: uy-citibank-pagos
+    country: UY
+    kind: evidence
+    priority: 1
+    url: https://www.citibank.com/icg/sa/latam/uruguay/cash-management/assets/docs/pagos.pdf
+    notes: Entrega automática de archivos y host to host
+  - id: uy-brou-formato-archivos
+    country: UY
+    kind: evidence
+    priority: 2
+    url: https://www.brou.com.uy/documents/20182/135410/formato-proveedores.pdf/1ee4968f-e7c1-4cdd-b31f-85d17b1b5d15
+    notes: Layout de archivos del BROU
+  - id: uy-bcu-informacion-contable
+    country: UY
+    kind: evidence
+    priority: 1
+    url: https://www.gub.uy/tramites/solicitud-informacion-contable-instituciones
+    notes: Saldos y movimientos por correo electrónico
+  - id: mx-contpaqi-carta-tecnica
+    country: MX
+    kind: evidence
+    priority: 1
+    url: https://conocimiento.blob.core.windows.net/conocimiento/2019/APPS/Componentes/CartasTecnicas/Carta_Tecnica_Componentes_501.pdf
+    notes: ERP sobre SQL Server
+  - id: mx-contpaqi-modelo-sql
+    country: MX
+    kind: evidence
+    priority: 2
+    secondary: true
+    url: https://github.com/AndresRamos/Contpaqi
+    notes: Repositorio de terceros con el modelo de tablas
+  - id: mx-aspel-sae-base-datos
+    country: MX
+    kind: evidence
+    priority: 1
+    follow_links: false
+    url: https://saeportaldeclientes.aspel.com.mx/wp-content/uploads/2023/06/S023_Abrir_bases_de_datos_Aspel_SAE_80.pdf
+    notes: "Guía de soporte de Aspel: abrir la base Firebird de SAE 8 con ISQL"
+  - id: mx-aspel-prod-ficha
+    country: MX
+    kind: evidence
+    priority: 1
+    follow_links: false
+    url: https://www.aspel.com.mx/assets/aspelcom/images/productos/prod/ficha-tecnica-prod.pdf
+    notes: "Ficha técnica de Aspel PROD: base de datos Firebird y SQL Server"
+  - id: mx-alegra-api
+    country: MX
+    kind: evidence
+    priority: 1
+    follow_links: false
+    url: https://developer.alegra.com/reference
+    notes: "Referencia pública de la API de Alegra, con catálogo de parámetros por país"
+  - id: uy-itau-formato-upload
+    country: UY
+    kind: evidence
+    priority: 1
+    follow_links: false
+    url: https://www.itaulinkempresa.com.uy/ilestatic/manual/Formato_Upload_IEmpresa.pdf
+    notes: "Itaú Uruguay: formatos de archivo posicional para carga automática (pagos, cobranzas)"
+  - id: uy-brou-formato-proveedores
+    country: UY
+    kind: evidence
+    priority: 2
+    follow_links: false
+    url: https://www.brou.com.uy/documents/20182/135410/formato-proveedores.pdf/1ee4968f-e7c1-4cdd-b31f-85d17b1b5d15
+    notes: "BROU: formato de archivo para pago a proveedores"
+  - id: mx-contpaqi-bancos-importacion
+    country: MX
+    kind: evidence
+    priority: 1
+    follow_links: false
+    url: https://www.contpaqi.com/publicaciones/contabilidad/evita-la-captura-manual-de-cargas-masivas-de-documentos-bancarios
+    notes: "CONTPAQi Bancos: importación de movimientos desde hoja de cálculo o TXT"
+  - id: mx-aspel-layouts-iconet
+    country: MX
+    kind: evidence
+    priority: 2
+    follow_links: false
+    url: https://iconet.com.mx/descarga-gratis-todos-los-layouts-de-los-sistemas-aspel-ahora-mismo/
+    notes: "Layouts de importación de Aspel SAE, COI, NOI y BANCO (distribuidor, no Aspel oficial)"
